@@ -5472,7 +5472,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: BrianRWagner/ai-marketing-skills
-    kind: tool
+    kind: skill
     name: ai-marketing-skills
     url: https://github.com/BrianRWagner/ai-marketing-skills
     summary: 20 free marketing skills that AI actually executes. Built for Claude Code; also works with Codex, ChatGPT, Cursor and Gr
@@ -5884,7 +5884,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: CathyErer/reading-explorer-lesson-plan-skill
-    kind: tool
+    kind: skill
     name: reading-explorer-lesson-plan-skill
     url: https://github.com/CathyErer/reading-explorer-lesson-plan-skill
     summary: "Claude skill: turn any Reading Explorer unit PDF into a 5-file set of bilingual ESL teaching materials | 上传 RE 单元 PDF，一键"
@@ -12100,7 +12100,7 @@ entries:
       archived: false
       last_checked: 2026-12-25T00:00:00Z
   - id: IrtezaAsadRizvi/article-writing-skills
-    kind: tool
+    kind: skill
     name: article-writing-skills
     url: https://github.com/IrtezaAsadRizvi/article-writing-skills
     summary: Article, blog & paper writing prompts and Claude skills modelled on famous engineers and researchers. Works with Claude
@@ -15756,7 +15756,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: Liamrjohnston/hook-master-skill
-    kind: tool
+    kind: skill
     name: hook-master-skill
     url: https://github.com/Liamrjohnston/hook-master-skill
     summary: "A Claude skill suite that critiques and fixes your short-video hook. Paste the link into Claude Code and say: Clone this"
@@ -18508,7 +18508,7 @@ entries:
       issue: null
       grace_until: null
   - id: Nectiv-Digital/nectiv-claude-skills
-    kind: tool
+    kind: skill
     name: nectiv-claude-skills
     url: https://github.com/Nectiv-Digital/nectiv-claude-skills
     summary: Reusable Claude Code skills by Nectiv Digital
@@ -18550,7 +18550,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: Neelshah1810/Claude-Video-Skills
-    kind: tool
+    kind: skill
     name: Claude-Video-Skills
     url: https://github.com/Neelshah1810/Claude-Video-Skills
     summary: 11 Claude skills that make professional motion-graphics videos (launch films, explainers, social ads, data stories) as H
@@ -19430,7 +19430,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: Ootto-AI/claude-virality-skill
-    kind: tool
+    kind: skill
     name: claude-virality-skill
     url: https://github.com/Ootto-AI/claude-virality-skill
     summary: "The Claude skill that ran an Instagram page to 3.5M views: hooks that do something extraordinary in the first 3 seconds,"
@@ -19980,7 +19980,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: OrrrGE/cos-topconf-skill
-    kind: tool
+    kind: skill
     name: cos-topconf-skill
     url: https://github.com/OrrrGE/cos-topconf-skill
     summary: A meta-skill that distills any research domain's top-venue papers or study materials into an anti-defensive, mechanicall
@@ -20211,7 +20211,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: PHANTOMTONYT/motion-design-skills
-    kind: tool
+    kind: skill
     name: motion-design-skills
     url: https://github.com/PHANTOMTONYT/motion-design-skills
     summary: "Five animation styles as Claude skills: 3D toy, kinetic type, hand-drawn cartoon, system diagrams, data charts. Describe"
@@ -24047,7 +24047,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: Stupi9/snx-style-skills
-    kind: tool
+    kind: skill
     name: snx-style-skills
     url: https://github.com/Stupi9/snx-style-skills
     summary: 'Free Claude skills for Roblox-look "In this town" story shorts in Blender: style, camera movement and 3D bug check.'
@@ -27597,7 +27597,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: YudiG12/ganeko-skills
-    kind: tool
+    kind: skill
     name: ganeko-skills
     url: https://github.com/YudiG12/ganeko-skills
     summary: "Atomic Claude Code skills I actually use: install one or all, each does one job"
@@ -28749,7 +28749,7 @@ entries:
       archived: false
       last_checked: 2026-12-25T00:00:00Z
   - id: adamentwistle/fable-skills
-    kind: tool
+    kind: skill
     name: fable-skills
     url: https://github.com/adamentwistle/fable-skills
     summary: "39 engineering-discipline skills with a blind-graded benchmark: opus 5 loaded with them matched fable 5.1 running bare."
@@ -35859,7 +35859,7 @@ entries:
       issue: null
       grace_until: null
   - id: berlified/video-skills
-    kind: tool
+    kind: skill
     name: video-skills
     url: https://github.com/berlified/video-skills
     summary: A collection of three production-ready Claude Skills for creating vertical (9:16) explainer videos in distinct visual st
@@ -39060,7 +39060,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: cjh-solver/MathModeling-Skills-Arsenal
-    kind: tool
+    kind: skill
     name: MathModeling-Skills-Arsenal
     url: https://github.com/cjh-solver/MathModeling-Skills-Arsenal
     summary: 面向数学建模竞赛的 AI Agent 技能集：读题建模、求解、可视化、论文写作与终稿评审。35 skills for CUMCM / MCM / ICM.
@@ -44061,7 +44061,7 @@ entries:
       issue: null
       grace_until: null
   - id: dominikmartn/nothing-design-skill
-    kind: tool
+    kind: skill
     name: nothing-design-skill
     url: https://github.com/dominikmartn/nothing-design-skill
     summary: A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.
@@ -49044,7 +49044,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: generalizingai/claude-animated-documentary-skill
-    kind: tool
+    kind: skill
     name: claude-animated-documentary-skill
     url: https://github.com/generalizingai/claude-animated-documentary-skill
     summary: "Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit"
@@ -49953,7 +49953,7 @@ entries:
       issue: null
       grace_until: null
   - id: gokalpgecekusu/artcraft-skills
-    kind: mcp
+    kind: skill
     name: artcraft-skills
     url: https://github.com/gokalpgecekusu/artcraft-skills
     summary: "ArtCraft Skills: 20 app skills plus an Artcraft router for Claude Code, Codex, Cursor, Gemini CLI and OpenCode — drive P"
@@ -50210,7 +50210,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: googlecreativelab/agent-skills
-    kind: tool
+    kind: skill
     name: agent-skills
     url: https://github.com/googlecreativelab/agent-skills
     summary: A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab.
@@ -54841,7 +54841,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: instavm/open-skills
-    kind: tool
+    kind: skill
     name: open-skills
     url: https://github.com/instavm/open-skills
     summary: "OpenSkills: Run Claude Skills Locally using any LLM"
@@ -55131,7 +55131,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: ishwarjha/claude-marketing-research-skill
-    kind: tool
+    kind: skill
     name: claude-marketing-research-skill
     url: https://github.com/ishwarjha/claude-marketing-research-skill
     summary: An awesome Claude skill for structured marketing research system. Covers competitor analysis, avatar profiling, position
@@ -55433,7 +55433,7 @@ entries:
       archived: false
       last_checked: 2026-12-25T00:00:00Z
   - id: j4flmao/agent-skills
-    kind: tool
+    kind: skill
     name: agent-skills
     url: https://github.com/j4flmao/agent-skills
     summary: 587 fact-checked agent skills (SKILL.md) for Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf, OpenCode and Amp. Se
@@ -55868,7 +55868,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: janestreet/agent_skills
-    kind: tool
+    kind: skill
     name: agent_skills
     url: https://github.com/janestreet/agent_skills
     summary: Agent skills
@@ -57603,7 +57603,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: jsath/claude-skills
-    kind: tool
+    kind: skill
     name: claude-skills
     url: https://github.com/jsath/claude-skills
     summary: Free Claude skills from my reels, plus the CLAUDE.md I run everything from. @johannships
@@ -60902,7 +60902,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: larchanka/skills
-    kind: tool
+    kind: skill
     name: skills
     url: https://github.com/larchanka/skills
     summary: This repository is a collection of independent skills and tools for software development and automation. Each skill is a
@@ -61543,7 +61543,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: lhitches/claude-seo-skills
-    kind: tool
+    kind: skill
     name: claude-seo-skills
     url: https://github.com/lhitches/claude-seo-skills
     summary: 60 free Claude Skills for SEO and AI search. Built by Hawk Academy + StudioHawk. Drop into Claude Desktop and run.
@@ -63052,7 +63052,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: lsj4232/KR_PATENT_SKILL
-    kind: tool
+    kind: skill
     name: KR_PATENT_SKILL
     url: https://github.com/lsj4232/KR_PATENT_SKILL
     summary: 한국 변리사 실무를 위한 Claude 스킬 모음 — 발명자 미팅부터 한국 특허 명세서 작성, docx 출력까지
@@ -64336,7 +64336,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: mardab96/ecommerce-claude-skills
-    kind: tool
+    kind: skill
     name: ecommerce-claude-skills
     url: https://github.com/mardab96/ecommerce-claude-skills
     summary: No description provided upstream.
@@ -65242,7 +65242,7 @@ entries:
       issue: null
       grace_until: null
   - id: mcncarl/yichen-skills
-    kind: tool
+    kind: skill
     name: yichen-skills
     url: https://github.com/mcncarl/yichen-skills
     summary: 公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving
@@ -69524,7 +69524,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: next-token-tv/next-token-skill
-    kind: tool
+    kind: skill
     name: next-token-skill
     url: https://github.com/next-token-tv/next-token-skill
     summary: 让 AI Agent 检索 Next Token｜词元之外 播客的 Skill：回答 AI 问题时引用主理人观点，并附 B 站 / YouTube 时间戳直跳链接
@@ -74018,7 +74018,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: pedrojaques99/visant-skills-public
-    kind: tool
+    kind: skill
     name: visant-skills-public
     url: https://github.com/pedrojaques99/visant-skills-public
     summary: "Skills de Claude Code da Visant: auditoria de UI anti-slop, motion, frontend, copy. Com detectores executáveis."
@@ -74690,7 +74690,7 @@ entries:
       archived: false
       last_checked: 2026-12-25T00:00:00Z
   - id: pkid9212/pixelbanana-skills
-    kind: tool
+    kind: skill
     name: pixelbanana-skills
     url: https://github.com/pkid9212/pixelbanana-skills
     summary: Claude Code skills for exact-size pixel art and sprite sheets with Nano Banana (Gemini)
@@ -76445,7 +76445,7 @@ entries:
       archived: false
       last_checked: 2026-12-25T00:00:00Z
   - id: rdoser13/free-claude-skills
-    kind: tool
+    kind: skill
     name: free-claude-skills
     url: https://github.com/rdoser13/free-claude-skills
     summary: "Free Claude marketing skills for Claude Code by Ryan Doser: 16 MIT-licensed skills for SEO, keyword research, CRO, landi"
@@ -77772,7 +77772,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: robpalmer99/claude-code-copywriting-skills
-    kind: tool
+    kind: skill
     name: claude-code-copywriting-skills
     url: https://github.com/robpalmer99/claude-code-copywriting-skills
     summary: Five free Claude Code skills for direct response copywriting — by Rob Palmer. Companion to robpalmer.com/blog/claude-cod
@@ -78061,7 +78061,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: ronkenx9/motion-library-skill
-    kind: tool
+    kind: skill
     name: motion-library-skill
     url: https://github.com/ronkenx9/motion-library-skill
     summary: "An agent skill for Claude Code and Codex: study great motion design, then invent original work instead of copying refere"
@@ -79648,7 +79648,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: scholay-academic/skills
-    kind: tool
+    kind: skill
     name: skills
     url: https://github.com/scholay-academic/skills
     summary: A curated, links-only index of open-source agent skills for research, arranged by Scholay Workbench's tasks. 科研 AI Skill
@@ -83577,7 +83577,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: streamlit/agent-skills
-    kind: tool
+    kind: skill
     name: agent-skills
     url: https://github.com/streamlit/agent-skills
     summary: Official agent skill for building Streamlit apps with Claude Code, Codex, Cursor, Gemini, Copilot, and other coding agen
@@ -90038,7 +90038,7 @@ entries:
       archived: false
       last_checked: 2026-10-28T10:24:33Z
   - id: w95/awesome-claude-corporate-skills
-    kind: tool
+    kind: skill
     name: awesome-claude-corporate-skills
     url: https://github.com/w95/awesome-claude-corporate-skills
     summary: 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales,
@@ -91267,7 +91267,7 @@ entries:
       archived: false
       last_checked: 2026-12-25T00:00:00Z
   - id: wish-motion/skills
-    kind: tool
+    kind: skill
     name: skills
     url: https://github.com/wish-motion/skills
     summary: "AI Agent skills for video, motion & CC0 audio: claude-promo (horizon-arc & circle), music-mv (10 code styles), real-musi"

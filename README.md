@@ -116,6 +116,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [claude-code-best/claude-code](https://github.com/claude-code-best/claude-code) | 23,077 | 2026-10-26 |  | 原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复 |
 | [liyupi/ai-guide](https://github.com/liyupi/ai-guide) | 21,698 | 2026-10-22 |  | 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全 |
 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 21,658 | 2026-10-18 |  | A Claude Code skill that turns a technical idea into a detailed, interactive isometric figure of a real machine. It make |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | 21,632 | 2026-11-30 |  | Agent skills |
 | [google/skills](https://github.com/google/skills) | 21,630 | 2026-10-27 |  | Agent Skills for Google products and technologies |
 | [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 21,299 | 2026-09-23 |  | Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。 |
 | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 20,882 | 2026-12-25 |  | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand |
@@ -270,6 +271,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | 5,717 | 2026-10-26 |  | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing En |
 | [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) | 5,618 | 2026-10-16 |  | Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to |
 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | 5,617 | 2026-10-26 |  | AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 \| Agent skills for AI short-drama production — character bibles, adaptation o |
+| [mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills) | 5,600 | 2026-12-24 |  | 公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving |
 | [weave-os/router](https://github.com/weave-os/router) | 5,593 | 2026-10-28 |  | Model router for agentic systems. Routes every prompt to the right model in \<50ms. Cut costs 40-70% with just an endpoin |
 | [workweave/router](https://github.com/workweave/router) | 5,593 | 2026-10-28 |  | Model router for agentic systems. Routes every prompt to the right model in \<50ms. Cut costs 40-70% with just an endpoin |
 | [langgptai/awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts) | 5,552 | 2026-10-15 |  | This repo includes Claude prompt curation to use Claude better. |
@@ -447,6 +449,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) | 3,000 | 2026-10-28 |  | Run Pi and Claude Code directly in Codex Desktop. 在 Codex Desktop 中直接运行 Pi 和 Claude Code。 |
 | [dzhng/jevgrep](https://github.com/dzhng/jevgrep) | 2,989 | 2026-10-21 |  | Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context. |
 | [huangwb8/ChineseResearchLaTeX](https://github.com/huangwb8/ChineseResearchLaTeX) | 2,982 | 2026-10-17 |  | 中国科研常用LaTeX模板集 |
+| [dominikmartn/nothing-design-skill](https://github.com/dominikmartn/nothing-design-skill) | 2,970 | 2026-11-10 |  | A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial. |
 | [Tiger3807861189/J-Space-Cognition-Suite](https://github.com/Tiger3807861189/J-Space-Cognition-Suite) | 2,960 | 2026-09-14 |  | J-Space Cognition Suite — a model-agnostic inference-time control suite for deep reasoning, long-horizon work, verificat |
 | [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | 2,955 | 2026-10-22 |  | A super light-weight embedded code search engine CLI (AST based) that just works - improves speed and efficiency for co |
 | [intellectronica/ruler](https://github.com/intellectronica/ruler) | 2,952 | 2026-10-27 |  | Ruler — apply the same rules to all coding agents |
@@ -1624,6 +1627,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter) | 488 | 2026-10-09 |  | Three lines of code to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining qualit |
 | [microsoft/win-dev-skills](https://github.com/microsoft/win-dev-skills) | 488 | 2026-10-26 |  | Agents and skills for building Windows apps with WinUI 3 and the Windows App SDK |
 | [cosmicstack-labs/mercury-agent-skills](https://github.com/cosmicstack-labs/mercury-agent-skills) | 486 | 2026-08-25 |  | A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, pe |
+| [BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) | 485 | 2026-11-14 |  | 20 free marketing skills that AI actually executes. Built for Claude Code; also works with Codex, ChatGPT, Cursor and Gr |
 | [aerovato/operator-memory](https://github.com/aerovato/operator-memory) | 485 | 2026-10-27 |  | The self-improving context engine for coding agents. |
 | [cablate/mcp-google-map](https://github.com/cablate/mcp-google-map) | 485 | 2026-10-22 |  | 18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone C |
 | [jumodada/Drissionpage-MCP-Server](https://github.com/jumodada/Drissionpage-MCP-Server) | 485 | 2026-09-14 |  | DrissionPage MCP Server · Browser automation for Claude Code, Codex, and MCP clients |
@@ -1679,6 +1683,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [chengyi-ai/cy-carousel-skill](https://github.com/chengyi-ai/cy-carousel-skill) | 457 | 2026-12-25 |  | 图文轮播 Agent Skill：选题、一手出处查证、开放授权素材、逐页排版与自动检查，交付封面＋10 页及来源清单 |
 | [cnfjlhj/ai-collab-playbook](https://github.com/cnfjlhj/ai-collab-playbook) | 457 | 2026-10-13 |  | Practical AI collaboration playbook for research, writing, reading, and coding: article, prompts, agent rules, and reusa |
 | [derek-larson14/obsidian-claude-sidebar](https://github.com/derek-larson14/obsidian-claude-sidebar) | 456 | 2026-10-25 |  | Run Claude Code, Codex, and other agent CLIs in Obsidian |
+| [instavm/open-skills](https://github.com/instavm/open-skills) | 456 | 2026-11-28 |  | OpenSkills: Run Claude Skills Locally using any LLM |
 | [jabrena/plinth](https://github.com/jabrena/plinth) | 456 | 2026-10-27 |  | Plinth is an AI-native engineering toolkit for modern Java enterprise SDLC, built around reusable Commands, Agents, Skil |
 | [AustinZ21/cinematic-skills](https://github.com/AustinZ21/cinematic-skills) | 455 | 2026-11-13 |  | Agent skills that direct films, not just generate them: camera language, shot planning and a still-to-film pipeline for |
 | [SponsioLabs/Sponsio](https://github.com/SponsioLabs/Sponsio) | 455 | 2026-10-26 |  | Deterministic safety solutions for probabilistic AI agents |
@@ -1838,6 +1843,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) | 381 | 2026-10-13 |  | AI agent skills for TestMu AI (Formerly LambdaTest). |
 | [delexw/claude-code-trace](https://github.com/delexw/claude-code-trace) | 381 | 2026-10-24 |  | Claude Code session log viewer for JSONL files in ~/.claude/projects. Browse conversations, tool calls, tokens, and live |
 | [junxchan54-maker/mcd-cn-assistant](https://github.com/junxchan54-maker/mcd-cn-assistant) | 381 | 2026-10-27 |  | 🍟 麦当劳中国官方 MCP 智能助手技能：把 35 个原子工具编排成 4 条业务流 —— 活动推送 · 联名关注 · 最优惠点餐 · 多人群点聚合账单。算价用 calculate-price 真算，下单必二次确认。｜McDonald's |
+| [w95/awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) | 381 | 2026-12-14 |  | 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, |
 | [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) | 379 | 2026-10-24 |  | Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up |
 | [xiaojilele-glitch/WhyBuddy](https://github.com/xiaojilele-glitch/WhyBuddy) | 379 | 2026-09-22 |  | A Simple and Universal Product Rehearsal Engine, Speccing Anything. 简洁通用的产品推演引擎，推演万物。 |
 | [Charliecl-Lau/HireReady](https://github.com/Charliecl-Lau/HireReady) | 377 | 2026-12-24 |  | An AI agent skill for job seekers: benchmark your resume against documented peers, rewrite it from facts you confirm, an |
@@ -2047,8 +2053,10 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [alchaincyf/trump-skill](https://github.com/alchaincyf/trump-skill) | 283 | 2026-10-13 |  | 特朗普的思维操作系统。不是模仿秀，是可运行的谈判与权力分析框架。Made with 女娲.skill |
 | [apify/awesome-skills](https://github.com/apify/awesome-skills) | 283 | 2026-09-22 |  | Community collection of Apify agent skills for AI coding assistants |
 | [danielvm-git/bigpowers](https://github.com/danielvm-git/bigpowers) | 283 | 2026-10-25 |  | Agent skills synthesizing years of software engineering discipline into a prescriptive methodology for solo developers |
+| [googlecreativelab/agent-skills](https://github.com/googlecreativelab/agent-skills) | 283 | 2026-12-14 |  | A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab. |
 | [pax-beehive/paxm](https://github.com/pax-beehive/paxm) | 283 | 2026-08-28 |  | Persistent, provider-neutral memory for Codex, Claude Code, OpenCode, Pi, and MCP coding agents. |
 | [tamtom/play-console-cli](https://github.com/tamtom/play-console-cli) | 283 | 2026-10-26 |  | Fast CLI for Google Play Console, for developers optimized for your agentic development flows |
+| [wish-motion/skills](https://github.com/wish-motion/skills) | 283 | 2026-12-08 |  | AI Agent skills for video, motion & CC0 audio: claude-promo (horizon-arc & circle), music-mv (10 code styles), real-musi |
 | [zero-lab-ai/skills](https://github.com/zero-lab-ai/skills) | 283 | 2026-10-15 |  | Portable, evidence-bound security skills for authorized defensive assessment, red teaming, penetration testing, detectio |
 | [Misaka-Mikoto-Tech/agent-skills](https://github.com/Misaka-Mikoto-Tech/agent-skills) | 282 | 2026-09-21 |  | Reusable AI agent skills for Codex, including a PowerShell skill for safe Windows command invocation and optional MCP ut |
 | [appariciojunior/video-editor-skills](https://github.com/appariciojunior/video-editor-skills) | 282 | 2026-10-23 |  | Skills that teach Claude Code to be a first-pass video editor in DaVinci Resolve: transcript cuts, vlog pacing, B-roll, |
@@ -2189,6 +2197,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [ReinaMacCredy/maestro](https://github.com/ReinaMacCredy/maestro) | 235 | 2026-10-17 |  | Gives Claude Code, Codex, and CI a shared task system, verdict ledger, and state store so agent work is traceable and au |
 | [holy-templar/marketing-agi](https://github.com/holy-templar/marketing-agi) | 235 | 2026-08-20 |  | Marketing AGI: an entire marketing department as one Claude skill. 14 modules: audits scored 0-100, an 18-tactic hook en |
 | [maobao-ai/banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) | 235 | 2026-12-15 |  | Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 |
+| [YudiG12/ganeko-skills](https://github.com/YudiG12/ganeko-skills) | 234 | 2026-12-02 |  | Atomic Claude Code skills I actually use: install one or all, each does one job |
 | [brenoepics/video-to-skill](https://github.com/brenoepics/video-to-skill) | 234 | 2026-12-25 |  | Turn any tutorial video into a verified, installable AI-agent skill. Reads the screen, not the transcript. Runs locally. |
 | [erduo1998-cell/erduo-broll-loop-engineering](https://github.com/erduo1998-cell/erduo-broll-loop-engineering) | 234 | 2026-10-10 |  | SRT 驱动的双后端 B-roll Agent Skill：自动路由 HyperFrames / Remotion，集成 152 张 Shotcraft 镜头卡 |
 | [jiabaobei/skills-constitution](https://github.com/jiabaobei/skills-constitution) | 234 | 2026-10-18 |  | Skills Constitution — meta-rule governing all skill invocations across agent platforms |
@@ -2228,6 +2237,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [antopolskiy/kanban-md](https://github.com/antopolskiy/kanban-md) | 226 | 2026-10-05 |  | File-based kanban board for autonomous agentic loop. CLI and TUI for multi-agent workflows. Skills included. |
 | [kunchenguid/headless](https://github.com/kunchenguid/headless) | 226 | 2026-11-22 |  | Agent skill that sets up a headless Mac, Linux or Windows machine over SSH, step by step, without ever seeing the admin |
 | [scarletkc/agents](https://github.com/scarletkc/agents) | 226 | 2026-10-28 |  | Shared standards and reusable skills for Claude Code, Codex CLI, and other AI coding agents. |
+| [streamlit/agent-skills](https://github.com/streamlit/agent-skills) | 226 | 2026-12-23 |  | Official agent skill for building Streamlit apps with Claude Code, Codex, Cursor, Gemini, Copilot, and other coding agen |
 | [LKbaba/Claude-code-ChatInWindows](https://github.com/LKbaba/Claude-code-ChatInWindows) | 225 | 2026-09-25 |  | Full-featured GUI for Claude Code CLI in VS Code — Windows (no WSL) & macOS. Third-party API, MCP plugins, Skills, Hooks |
 | [UditAkhourii/cdaf](https://github.com/UditAkhourii/cdaf) | 225 | 2026-08-28 |  | CDAF (Cached Descriptive Asset Files) - open sidecar format for video so AI agents stop re-analyzing the same footage. S |
 | [adrianpunk/punk-ip-illustrations](https://github.com/adrianpunk/punk-ip-illustrations) | 225 | 2026-09-15 |  | Punk personal IP article illustration Agent Skill |
@@ -2588,6 +2598,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [zeuikli/claude-code-workspace](https://github.com/zeuikli/claude-code-workspace) | 156 | 2026-10-28 |  | No description provided upstream. |
 | [UiPath/coder_eval](https://github.com/UiPath/coder_eval) | 155 | 2026-10-28 |  | Test that your Claude Code skills, MCP servers, and CLIs actually work when an agent uses them — sandboxed YAML suites, |
 | [akseolabs-seo/cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui) | 155 | 2026-11-29 |  | An agent skill that directs websites and apps the way films are made: cast a director, write a shot list, shoot it, scre |
+| [gokalpgecekusu/artcraft-skills](https://github.com/gokalpgecekusu/artcraft-skills) | 155 | 2026-12-24 |  | ArtCraft Skills: 20 app skills plus an Artcraft router for Claude Code, Codex, Cursor, Gemini CLI and OpenCode — drive P |
 | [heptameta/heptabase-cli-skills](https://github.com/heptameta/heptabase-cli-skills) | 155 | 2026-10-26 |  | Agent skills for Heptabase CLI. |
 | [jinzhezenggroup/computational-chemistry-agent-skills](https://github.com/jinzhezenggroup/computational-chemistry-agent-skills) | 155 | 2026-10-26 |  | Agent skills to run computational-chemistry tasks, used in OpenClaw |
 | [maplibre/maplibre-agent-skills](https://github.com/maplibre/maplibre-agent-skills) | 155 | 2026-10-27 |  | Community-maintained agent skills for MapLibre GL JS — helping AI coding assistants write better mapping code |
@@ -2630,6 +2641,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [raintree-technology/hig-doctor](https://github.com/raintree-technology/hig-doctor) | 148 | 2026-10-24 |  | Apple HIG reference and cross-framework UI audit tooling for agents. |
 | [unclecatvn/agent-skills](https://github.com/unclecatvn/agent-skills) | 148 | 2026-10-22 |  | Odoo Skills Documentation |
 | [Gaoyuan-0423/biomedical-paper-reader](https://github.com/Gaoyuan-0423/biomedical-paper-reader) | 147 | 2026-10-26 |  | 单篇生物医学论文精读 skill：逐图理解研究逻辑、评估证据边界、提炼可检验的课题设计。 |
+| [OrrrGE/cos-topconf-skill](https://github.com/OrrrGE/cos-topconf-skill) | 147 | 2026-12-04 |  | A meta-skill that distills any research domain's top-venue papers or study materials into an anti-defensive, mechanicall |
 | [aliyun/alibabacloud-ecs-troubleshoot-skills](https://github.com/aliyun/alibabacloud-ecs-troubleshoot-skills) | 147 | 2026-08-20 |  | Troubleshooting skills for Alibaba Cloud ECS |
 | [atmirrr/persian-motion-director](https://github.com/atmirrr/persian-motion-director) | 147 | 2026-10-06 |  | A Claude skill for pro motion design with correct Persian (Farsi) typography: no slideshows, no broken letters. 8 techni |
 | [haiderfarooq3/khan-explainer](https://github.com/haiderfarooq3/khan-explainer) | 147 | 2026-10-11 |  | Claude Code skill: Khan Academy style explainer videos. A pen draws while a voice explains. Free, local, no API keys. |
@@ -2741,6 +2753,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [longsizhuo/openInvest](https://github.com/longsizhuo/openInvest) | 132 | 2026-10-28 |  | Research-grade investment decision engine for AI agents: isolated multi-agent committee, auditable verdicts, backtests w |
 | [naheel0/dev-skills](https://github.com/naheel0/dev-skills) | 132 | 2026-12-25 |  | Agent skills for developers who publish on DEV.to: draft in your voice, strip machine tells, and change a tactic only af |
 | [robertguss/claude-code-toolkit](https://github.com/robertguss/claude-code-toolkit) | 132 | 2026-09-16 |  | A collection of custom skills that extend Claude's capabilities with specialized workflows, methods, and domain knowledg |
+| [scholay-academic/skills](https://github.com/scholay-academic/skills) | 132 | 2026-12-11 |  | A curated, links-only index of open-source agent skills for research, arranged by Scholay Workbench's tasks. 科研 AI Skill |
 | [webflow/webflow-skills](https://github.com/webflow/webflow-skills) | 132 | 2026-10-22 |  | Official Webflow Agent Skills |
 | [xixu-me/claude-code-toolkit](https://github.com/xixu-me/claude-code-toolkit) | 132 | 2026-10-17 |  | Comprehensive cross-platform toolkit for Claude Code |
 | [YiShu5/claude-skills](https://github.com/YiShu5/claude-skills) | 131 | 2026-10-16 |  | Battle-tested coding-agent skills for product, content, writing, presentations, and workflow automation. |
@@ -2899,8 +2912,10 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [Sherlockwz/AMA](https://github.com/Sherlockwz/AMA) | 114 | 2026-09-08 |  | ACL 2026 Code and Skills for “AMA: Adaptive Memory via Multi-Agent Collaboration”. |
 | [aufamubarak/plan-execute-verify-claude-code](https://github.com/aufamubarak/plan-execute-verify-claude-code) | 114 | 2026-10-28 |  | Best AI Coding Workflow Plugin Pipeline 2026 |
 | [ayingQAQ/McCosmos](https://github.com/ayingQAQ/McCosmos) | 114 | 2026-10-27 |  | McCosmos · 麦门星图｜基于麦当劳 MCP 的餐品营养对比与替代发现 Skill，提供独立运行包、可解释分析与三维星图。 |
+| [cjh-solver/MathModeling-Skills-Arsenal](https://github.com/cjh-solver/MathModeling-Skills-Arsenal) | 114 | 2026-11-20 |  | 面向数学建模竞赛的 AI Agent 技能集：读题建模、求解、可视化、论文写作与终稿评审。35 skills for CUMCM / MCM / ICM. |
 | [deckflow/deckprobe](https://github.com/deckflow/deckprobe) | 114 | 2026-09-22 |  | ffprobe for documents — probe PDF, Microsoft Office, and Apple iWork files without opening them. Rust CLI + browser WASM |
 | [feature-sliced/skills](https://github.com/feature-sliced/skills) | 114 | 2026-10-11 |  | AI agent skills for applying Feature-Sliced Design (FSD) v2.1 in frontend projects. |
+| [larchanka/skills](https://github.com/larchanka/skills) | 114 | 2026-12-24 |  | This repository is a collection of independent skills and tools for software development and automation. Each skill is a |
 | [osteele/claude-chat-viewer](https://github.com/osteele/claude-chat-viewer) | 114 | 2026-08-26 |  | View Claude chat conversations in the browser, from exported JSON files |
 | [slimeglitch/gryffin-calorai-ventus](https://github.com/slimeglitch/gryffin-calorai-ventus) | 114 | 2026-10-28 |  | Top AI Calorie Tracker GitHub 2026 |
 | [CALLE-AI/awesome-phone-call-agents](https://github.com/CALLE-AI/awesome-phone-call-agents) | 113 | 2026-10-28 |  | Portable phone-call Agent Skills, apps, examples, adapters, and scheduler recipes for AI agents. |
@@ -2964,6 +2979,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [jiahuiqu17/paper-signal](https://github.com/jiahuiqu17/paper-signal) | 108 | 2026-08-12 |  | Subject-aware minimal-zine image production for Agent Skills: art direction, generation, series, evidence, and real-bitm |
 | [kangise/ecommerce-ai-skills](https://github.com/kangise/ecommerce-ai-skills) | 108 | 2026-10-26 |  | Cross-border e-commerce AI knowledge base, read by people and installed by agents: 69 trilingual guides, 878 prompts, a |
 | [mizzlelover/cida](https://github.com/mizzlelover/cida) | 108 | 2026-10-24 |  | 辞达 Cídá · 现代中文高质量表达 Skill。让 AI 依循任务目标、文本证据与话语机制，把值得表达的思想说清楚、说自然、说得有分寸。 |
+| [pkid9212/pixelbanana-skills](https://github.com/pkid9212/pixelbanana-skills) | 108 | 2026-12-14 |  | Claude Code skills for exact-size pixel art and sprite sheets with Nano Banana (Gemini) |
 | [ALBEDO-TABAI/lets-go-rss](https://github.com/ALBEDO-TABAI/lets-go-rss) | 107 | 2026-12-20 |  | AI-Powered Universal RSS Subscription Manager — YouTube, Vimeo, Behance, Twitter/X, 知识星球, B站, 微博, 抖音, 小红书 \| Claude Skill |
 | [Amey-Thakur/CLAUDE-CERTIFICATIONS](https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS) | 107 | 2026-10-28 |  | Study guide for all four Anthropic Claude certifications: Associate Foundations (CCAO-F), Developer Foundations (CCDV-F) |
 | [Dimon94/skills](https://github.com/Dimon94/skills) | 107 | 2026-10-28 |  | 个人 agent skill 库 — skills/ 为唯一真相源，agent 目录经 symlink 消费 |
@@ -3035,6 +3051,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [jinhanbuilds/hoist-the-elephant](https://github.com/jinhanbuilds/hoist-the-elephant) | 102 | 2026-08-24 |  | Re-anchor long conversations that drift through repeated local corrections. |
 | [whyashthakker/awesome-claude-code-mods](https://github.com/whyashthakker/awesome-claude-code-mods) | 102 | 2026-10-03 |  | Collection of 50 mods you can use with Claude Code. |
 | [PaulRBerg/agent-skills](https://github.com/PaulRBerg/agent-skills) | 101 | 2026-10-27 |  | PRB's collection of agent skills |
+| [adamentwistle/fable-skills](https://github.com/adamentwistle/fable-skills) | 101 | 2026-11-24 |  | 39 engineering-discipline skills with a blind-graded benchmark: opus 5 loaded with them matched fable 5.1 running bare. |
 | [frypan05/philosopher-OKF](https://github.com/frypan05/philosopher-OKF) | 101 | 2026-10-11 |  | Agent skill that turns any topic into one self-contained HTML study page: minimal, light focused, research-paper styled. |
 | [musoyangrigor/gitx-skill](https://github.com/musoyangrigor/gitx-skill) | 101 | 2026-10-15 |  | GitX is a portable AI-agent skill for creating clean Git commits, tagged branches, and safe pushes across Codex, Claude |
 | [nexscope-ai/nexscope-ecommerce-skills](https://github.com/nexscope-ai/nexscope-ecommerce-skills) | 101 | 2026-10-15 |  | 127 portable ecommerce skills for marketplace research, product discovery, keyword analysis, trends, sourcing, patent sc |
@@ -3163,6 +3180,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [nota-america/forgecat-agent-profiles](https://github.com/nota-america/forgecat-agent-profiles) | 93 | 2026-09-23 |  | Production-ready AI agent profiles for Claude Code, Cursor, and Codex. Search, install, and contribute ForgeCat packages |
 | [oil-oil/oil-skill-creator](https://github.com/oil-oil/oil-skill-creator) | 93 | 2026-10-28 |  | 创建、评审和改进 Skill，检查功能边界、首次配置、执行稳定性、兼容性与发布交付。 |
 | [originaleric/digcrawl](https://github.com/originaleric/digcrawl) | 93 | 2026-10-21 |  | Built by Dig: A local-first content crawler for AI agents. Retrieve web pages, posts, images, and videos from public and |
+| [pedrojaques99/visant-skills-public](https://github.com/pedrojaques99/visant-skills-public) | 93 | 2026-12-10 |  | Skills de Claude Code da Visant: auditoria de UI anti-slop, motion, frontend, copy. Com detectores executáveis. |
 | [pymc-labs/pymc-modeling](https://github.com/pymc-labs/pymc-modeling) | 93 | 2026-10-27 |  | LLM agent skill files for PyMC and PyTensor |
 | [tomsen02/oss-audit](https://github.com/tomsen02/oss-audit) | 93 | 2026-09-20 |  | Evaluate GitHub projects from an outside contributor's perspective. An agent skill with a read-only collector and eviden |
 | [Ayueh0102/Ronnier-skill](https://github.com/Ayueh0102/Ronnier-skill) | 92 | 2026-08-26 |  | 色彩科學／色度學完整中文學習筆記，包裝成 Claude Code skill，也支援 Codex。涵蓋 CIE 色度學、CIEDE2000、CIECAM02、色適應與演色性。 |
@@ -3254,6 +3272,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [jeongwookie/WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) | 86 | 2026-09-19 |  | Local-first Windows tray app for monitoring Claude Code and Codex tokens, costs, sessions, and rate limits |
 | [michtio/craftcms-claude-skills](https://github.com/michtio/craftcms-claude-skills) | 86 | 2026-10-27 |  | Production-ready Claude Code skills, agents, and project templates for Craft CMS 5 development |
 | [polars-inc/skills](https://github.com/polars-inc/skills) | 86 | 2026-10-26 |  | AI agent skills by Polars |
+| [ronkenx9/motion-library-skill](https://github.com/ronkenx9/motion-library-skill) | 86 | 2026-12-18 |  | An agent skill for Claude Code and Codex: study great motion design, then invent original work instead of copying refere |
 | [sdsrss/code-graph-mcp](https://github.com/sdsrss/code-graph-mcp) | 86 | 2026-10-26 |  | AST knowledge graph MCP server for Claude Code — semantic search, call graph traversal, HTTP route tracing, impact analy |
 | [swt-labs/vibe-better-with-claude-code-vbw](https://github.com/swt-labs/vibe-better-with-claude-code-vbw) | 86 | 2026-10-27 |  | Vibe Better With Claude Code - You're not an engineer anymore. You're a prompt jockey with commit access. At least do it |
 | [telekinesis-ai/telekinesis-examples](https://github.com/telekinesis-ai/telekinesis-examples) | 86 | 2026-10-27 |  | Telekinesis Agentic Skill Library: build AI-powered Computer Vision, Robotics and Physical AI applications. |
@@ -3398,6 +3417,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [eduardo-de-bastiani/slideshow-skill](https://github.com/eduardo-de-bastiani/slideshow-skill) | 76 | 2026-12-21 |  | An agent skill for building and revising self-contained HTML slide decks for offline presentation. |
 | [iammm0/secbot](https://github.com/iammm0/secbot) | 76 | 2026-10-26 |  | Authorized security testing workspace. v2 TypeScript terminal product on release; v1 Python on pypi-release; Go branch i |
 | [iamzifei/wechat-article-formatter-skill](https://github.com/iamzifei/wechat-article-formatter-skill) | 76 | 2026-08-12 |  | Claude Skill that format Wechat articles for 微信公众号 (微信公众号文章排版，支持自定义样式) |
+| [lsj4232/KR_PATENT_SKILL](https://github.com/lsj4232/KR_PATENT_SKILL) | 76 | 2026-11-20 |  | 한국 변리사 실무를 위한 Claude 스킬 모음 — 발명자 미팅부터 한국 특허 명세서 작성, docx 출력까지 |
 | [naveedharri/benai-skills](https://github.com/naveedharri/benai-skills) | 76 | 2026-10-09 |  | No description provided upstream. |
 | [orca-zhang/filens](https://github.com/orca-zhang/filens) | 76 | 2026-12-21 |  | 📄🔍 Office / PDF / iWork / CAD / 3D / RAW / 360° 🔒 Browser-local preview & conversion 🤖 Agent CLI with OCR, structure |
 | [sergebulaev/youtube-skills](https://github.com/sergebulaev/youtube-skills) | 76 | 2026-10-28 |  | YouTube and YouTube Shorts marketing skills for Claude Code and Codex: high-CTR titles, SEO descriptions, retention hook |
@@ -3501,6 +3521,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [mmTheBest/Research-Architect](https://github.com/mmTheBest/Research-Architect) | 69 | 2026-08-05 |  | An end-to-end research workflow skill for turning ideas into evidence-backed, citation-supported manuscript drafts |
 | [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) | 69 | 2026-09-09 |  | The official Pinecone marketplace for Claude Code Plugins |
 | [rnett/gradle-mcp](https://github.com/rnett/gradle-mcp) | 69 | 2026-10-25 |  | A comprehensive MCP server for Gradle. |
+| [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills) | 69 | 2026-11-10 |  | Five free Claude Code skills for direct response copywriting — by Rob Palmer. Companion to robpalmer.com/blog/claude-cod |
 | [t0mtaylor/peepshow](https://github.com/t0mtaylor/peepshow) | 69 | 2026-10-10 |  | Turn a video — or an animated GIF, APNG, or WebP — into a timeline of still frames so an LLM can "watch" it as a series |
 | [FRACerqueira/PromptPlus](https://github.com/FRACerqueira/PromptPlus) | 68 | 2026-08-28 |  | Interactive command-line toolkit for .Net core with powerful controls and commands to create professional console applic |
 | [Filip-Podstavec/claude-leverage](https://github.com/Filip-Podstavec/claude-leverage) | 68 | 2026-08-03 |  | Make any repo AI-first - write sustainable code from the start, or refactor a legacy codebase to prepare it for agent-dr |
@@ -3514,6 +3535,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [assafkip/investigators-copilot](https://github.com/assafkip/investigators-copilot) | 68 | 2026-10-24 |  | Free open-source OSINT and investigation toolkit for Claude Code: case management, 54 OSINT enrichment adapters, structu |
 | [aws-samples/sample-claude-code-agent-team](https://github.com/aws-samples/sample-claude-code-agent-team) | 68 | 2026-10-05 |  | Team of specialized AI agents that collaborate through a spec-driven development process. Full Stack Developer parent or |
 | [es617/obsidian-sync-mcp](https://github.com/es617/obsidian-sync-mcp) | 68 | 2026-10-18 |  | MCP server for Obsidian — access your vault from any AI agent, even when your machine is off. Powered by Self-hosted Liv |
+| [ishwarjha/claude-marketing-research-skill](https://github.com/ishwarjha/claude-marketing-research-skill) | 68 | 2026-11-08 |  | An awesome Claude skill for structured marketing research system. Covers competitor analysis, avatar profiling, position |
 | [k-kolomeitsev/data-structure-protocol](https://github.com/k-kolomeitsev/data-structure-protocol) | 68 | 2026-08-10 |  | Graph-based long-term memory skill for AI (LLM) coding agents — faster context, fewer tokens, safer refactors |
 | [kortix-ai/agent-computer-use](https://github.com/kortix-ai/agent-computer-use) | 68 | 2026-10-02 |  | Computer use CLI for AI agents |
 | [millw14/merrymen](https://github.com/millw14/merrymen) | 68 | 2026-10-28 |  | Autonomous trading agents for Robinhood Chain, inside hard on-chain limits. Use it from Claude: tell Claude "set up merr |
@@ -3600,6 +3622,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [hsynozdamar-byte/claude-skills-edited](https://github.com/hsynozdamar-byte/claude-skills-edited) | 63 | 2026-10-14 |  | Edited, credited copies of 59 open Claude Code skills and 6 subagents. Short descriptions, tighter bodies, original lice |
 | [magic5644/Graph-It-Live](https://github.com/magic5644/Graph-It-Live) | 63 | 2026-10-27 |  | Graph-It-Live VS Code Extension |
 | [neko-kai/claude-code-sandbox](https://github.com/neko-kai/claude-code-sandbox) | 63 | 2026-09-23 |  | macOS sandbox-exec config for Claude Code that restricts filesystem READ access for enhanced security |
+| [next-token-tv/next-token-skill](https://github.com/next-token-tv/next-token-skill) | 63 | 2026-11-12 |  | 让 AI Agent 检索 Next Token｜词元之外 播客的 Skill：回答 AI 问题时引用主理人观点，并附 B 站 / YouTube 时间戳直跳链接 |
 | [prakhar1114/ai_mime](https://github.com/prakhar1114/ai_mime) | 63 | 2026-08-21 |  | Automation harness that compiles a screen recording into a rerunnable script, with LLMs, only at decision points and sel |
 | [tghastings/strix-claude-code](https://github.com/tghastings/strix-claude-code) | 63 | 2026-10-27 |  | No description provided upstream. |
 | [tiezbro/paseo-agy-acp](https://github.com/tiezbro/paseo-agy-acp) | 63 | 2026-10-27 |  | Paseo product adapter for Google's official Antigravity ACP kernel: daemon context, mode/MCP adaptation, Admission queue |
@@ -3741,6 +3764,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [howincodes/claude-code-limiter](https://github.com/howincodes/claude-code-limiter) | 54 | 2026-10-08 |  | Per-user rate limits for Claude Code — share one subscription across your team with enforced quotas, credit budgets, and |
 | [iAmCorey/wifi-optimizer](https://github.com/iAmCorey/wifi-optimizer) | 54 | 2026-08-03 |  | Agent Skill for evidence-based Wi-Fi diagnosis and safe, reversible optimization. |
 | [intelligentnode/Intelli](https://github.com/intelligentnode/Intelli) | 54 | 2026-10-06 |  | Build multi-model chatbots and agents from intent, with Claude Code and Codex. |
+| [j4flmao/agent-skills](https://github.com/j4flmao/agent-skills) | 54 | 2026-11-17 |  | 587 fact-checked agent skills (SKILL.md) for Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf, OpenCode and Amp. Se |
 | [joomcode/joompulse-skills](https://github.com/joomcode/joompulse-skills) | 54 | 2026-09-28 |  | Public Claude agent skills that turn JoomPulse data into Mercado Livre seller workflows: market research, competitor tra |
 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | 54 | 2026-10-22 |  | Agentic coding, in your control |
 | [mrXrobot26/whatsapp-impersonate](https://github.com/mrXrobot26/whatsapp-impersonate) | 54 | 2026-12-13 |  | Claude Code skill that answers people on your own WhatsApp in your own voice: reads the chat, transcribes voice notes lo |
@@ -3846,6 +3870,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [0-to-1-Labs/claude-code-prompt-optimizer](https://github.com/0-to-1-Labs/claude-code-prompt-optimizer) | 48 | 2026-09-30 |  | AI-powered prompt optimization hook for Claude Code. Transforms simple prompts into comprehensive, structured instructio |
 | [MasihMoafi/Elpis](https://github.com/MasihMoafi/Elpis) | 48 | 2026-10-27 |  | You put an agent into an Elpis, and it becomes Elpis; Be Elpis my friend. |
 | [MiaoDX/intuitive-flow](https://github.com/MiaoDX/intuitive-flow) | 48 | 2026-10-11 |  | Shared config, skills, and update scripts for Claude Code, Codex, and Gemini CLI |
+| [Neelshah1810/Claude-Video-Skills](https://github.com/Neelshah1810/Claude-Video-Skills) | 48 | 2026-10-03 |  | 11 Claude skills that make professional motion-graphics videos (launch films, explainers, social ads, data stories) as H |
 | [Njengah/vibe-code-common-sense](https://github.com/Njengah/vibe-code-common-sense) | 48 | 2026-08-23 |  | Project rails for responsible AI coding: treat agents as dumb by default, guide them with blueprints, small PRs, verific |
 | [a-connoisseur/patch-claude-code](https://github.com/a-connoisseur/patch-claude-code) | 48 | 2026-10-27 |  | Patches Claude Code to show files read / commands run, and live streams thinking inline (optional) WITHOUT verbose mode. |
 | [duqaXxX/seedeep](https://github.com/duqaXxX/seedeep) | 48 | 2026-10-23 |  | What Claude Code is doing between your prompt and its answer, drawn live from the logs it already writes: every model ca |
@@ -3899,6 +3924,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [Cleveland-RD/hivehouse](https://github.com/Cleveland-RD/hivehouse) | 45 | 2026-10-21 |  | An agent hub for Claude Code: one hub runs teams of Claude Code agents across all your projects, with delegate mode, rev |
 | [DataZooDE/anofox-forecast](https://github.com/DataZooDE/anofox-forecast) | 45 | 2026-10-23 |  | Statistical timeseries forecasting in DuckDB |
 | [LaGrowthMachine/gtm-system](https://github.com/LaGrowthMachine/gtm-system) | 45 | 2026-10-07 |  | Open-source Claude skills and an MCP server for Sales and GTM teams: build Sales Navigator searches, write multichannel |
+| [Liamrjohnston/hook-master-skill](https://github.com/Liamrjohnston/hook-master-skill) | 45 | 2026-10-25 |  | A Claude skill suite that critiques and fixes your short-video hook. Paste the link into Claude Code and say: Clone this |
 | [MedAdemBHA/docflow](https://github.com/MedAdemBHA/docflow) | 45 | 2026-08-15 |  | Documentation memory for AI coding agents—route project knowledge, reduce repeated context loading, and validate living |
 | [SVAH-X/claude-code-but-priestess](https://github.com/SVAH-X/claude-code-but-priestess) | 45 | 2026-10-26 |  | A menu bar companion that lets you chat with 普瑞赛斯 (Priestess), backed by local Claude Code, Codex, or API. |
 | [Xopoko/build-swift-apps](https://github.com/Xopoko/build-swift-apps) | 45 | 2026-08-28 |  | Swift-focused AI agent skills for iOS and macOS: build, debug, simulator, SwiftUI, Xcode, App Store workflows. Part of P |
@@ -3987,6 +4013,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [Agoragentic/agoragentic-integrations](https://github.com/Agoragentic/agoragentic-integrations) | 41 | 2026-10-27 |  | Public adapters and discovery catalog for Triptych OS (Agent OS): agent frameworks, MCP/A2A/x402 protocols, workflows, w |
 | [AlekseiUL/openclaw-superagent](https://github.com/AlekseiUL/openclaw-superagent) | 41 | 2026-10-27 |  | Complete AI Agent System for OpenClaw — memory, self-healing, self-improvement, voice, automation |
 | [JKc66/custom-icons-skill](https://github.com/JKc66/custom-icons-skill) | 41 | 2026-09-18 |  | skill to create custom icons using IDEs or extentions that have image generation support |
+| [PHANTOMTONYT/motion-design-skills](https://github.com/PHANTOMTONYT/motion-design-skills) | 41 | 2026-10-15 |  | Five animation styles as Claude skills: 3D toy, kinetic type, hand-drawn cartoon, system diagrams, data charts. Describe |
 | [PsychQuant/che-ical-mcp](https://github.com/PsychQuant/che-ical-mcp) | 41 | 2026-10-27 |  | macOS Calendar & Reminders MCP server (29 tools) — native Swift EventKit for Claude Desktop & Code. Events + reminders C |
 | [Snowflake-Labs/snowflake-ai-kit](https://github.com/Snowflake-Labs/snowflake-ai-kit) | 41 | 2026-10-23 |  | Snowflake AI Kit: Cortex Code plugin for automatic Snowflake routing, envelope-based permission policy, and one-command |
 | [adityareddy-dev/deskstudio](https://github.com/adityareddy-dev/deskstudio) | 41 | 2026-10-28 |  | Your own design studio inside the coding agent you already use. |
@@ -4043,6 +4070,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [PigeonDan1/paper_claw](https://github.com/PigeonDan1/paper_claw) | 39 | 2026-10-28 |  | Paper Claw sends personalized daily research digests from arXiv and beyond straight to your inbox, featuring customizabl |
 | [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | 39 | 2026-10-10 |  | A community catalog of 2,384 agent skills for Meta's Muse personal assistant — curated, safety-reviewed, and free to use |
 | [alistaircrombwell/claude-code-integration-guide](https://github.com/alistaircrombwell/claude-code-integration-guide) | 39 | 2026-10-19 |  | Argolink-focused Claude coding integration guide for Claude Opus 5. |
+| [berlified/video-skills](https://github.com/berlified/video-skills) | 39 | 2026-12-15 |  | A collection of three production-ready Claude Skills for creating vertical (9:16) explainer videos in distinct visual st |
 | [cabbage2000-lab/textbook-writer-skills](https://github.com/cabbage2000-lab/textbook-writer-skills) | 39 | 2026-10-19 |  | UbD 逆向设计驱动的教材写作 skill 组合，一键装进 Claude Code / Codex / WorkBuddy：教学定位 → 五件套 gate → 章节树 gate → 四段式逐章写作 → 审核定稿。学科无关内核 + 可插拔学科 |
 | [chrisryugj/fable-ish](https://github.com/chrisryugj/fable-ish) | 39 | 2026-10-17 |  | Fable-style verification gate for Claude Code: don't say done until it's verified. Port of the Codex plugin by Agent Kor |
 | [cocodedk/loop-engineering](https://github.com/cocodedk/loop-engineering) | 39 | 2026-09-24 |  | A fact-checked knowledge base on Boris Cherny's 'loop' methodology for running Claude Code. |
@@ -4059,6 +4087,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [mayankjain0141/nixis](https://github.com/mayankjain0141/nixis) | 39 | 2026-09-02 |  | AI agent firewall that intercepts tool calls (file, shell, network) and enforces deterministic policies at sub-microseco |
 | [muralidharsoth-tech/andrew-ng-ml-claude-skills](https://github.com/muralidharsoth-tech/andrew-ng-ml-claude-skills) | 39 | 2026-10-25 |  | 吴恩达《机器学习》课程的 Claude Code 技能集，涵盖线性回归到推荐系统的完整流程。8 个交互式技能，智能推荐算法与参数，自动生成可视化诊断图表和可运行 Python 代码。 |
 | [proyecto26/sherlock-ai-plugin](https://github.com/proyecto26/sherlock-ai-plugin) | 39 | 2026-08-31 |  | Sherlock AI plugin; Research & Implementation Supercharged with a curated list of AI skills |
+| [rdoser13/free-claude-skills](https://github.com/rdoser13/free-claude-skills) | 39 | 2026-12-20 |  | Free Claude marketing skills for Claude Code by Ryan Doser: 16 MIT-licensed skills for SEO, keyword research, CRO, landi |
 | [sakisakisa-design/claude-code-daily](https://github.com/sakisakisa-design/claude-code-daily) | 39 | 2026-10-22 |  | No description provided upstream. |
 | [savanna0425/skillhot](https://github.com/savanna0425/skillhot) | 39 | 2026-10-28 |  | 每天更新的开源 Agent Skills 中文发现站、分类索引与 GitHub 榜单 |
 | [shinpr/codex-workflows](https://github.com/shinpr/codex-workflows) | 39 | 2026-10-23 |  | Development workflows for Codex that keep technical rigor and edge-case handling from becoming product overengineering. |
@@ -4113,12 +4142,14 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [Imolatte/claude-cli-telegram](https://github.com/Imolatte/claude-cli-telegram) | 36 | 2026-09-25 |  | Turn your Mac/Linux into a remote Claude Code terminal via Telegram. Spawns real CLI — sessions, streaming, approvals, v |
 | [KrishP147/skills](https://github.com/KrishP147/skills) | 36 | 2026-10-26 |  | 29 Claude Code skills, 4 subagents and 3 hooks: grilling, handoffs, a kanban workflow, an unattended orchestrator with a |
 | [Mr-Destroyer/zim-claude](https://github.com/Mr-Destroyer/zim-claude) | 36 | 2026-10-26 |  | UNLIMITED CLAUDE CODE / CLAUDE DESKTOP |
+| [Ootto-AI/claude-virality-skill](https://github.com/Ootto-AI/claude-virality-skill) | 36 | 2026-10-14 |  | The Claude skill that ran an Instagram page to 3.5M views: hooks that do something extraordinary in the first 3 seconds, |
 | [TypeSafeAI/jev-harness](https://github.com/TypeSafeAI/jev-harness) | 36 | 2026-10-27 |  | A custom coding harness for TypeSafe AI's Jev: an LLM proposes, Jev answers narrow questions, code decides, every step l |
 | [averma416/consulting-gauntlet](https://github.com/averma416/consulting-gauntlet) | 36 | 2026-11-11 |  | Full-stack consulting skill for Claude Code — 6 AI agents, 16 strategy frameworks, CPA-level financial modeling, zero ha |
 | [coinpaprika/skills](https://github.com/coinpaprika/skills) | 36 | 2026-10-21 |  | Claude Code skills for querying Coinpaprika and DexPaprika crypto market data (CEX prices, DEX pools, tokens, OHLCV). |
 | [danielrosehill/Claude-Code-MCP-List](https://github.com/danielrosehill/Claude-Code-MCP-List) | 36 | 2026-10-21 |  | Short collection of MCPs I use / to install for CC on Linux Desktop |
 | [datallmhub/claude-governance](https://github.com/datallmhub/claude-governance) | 36 | 2026-10-07 |  | Claude Code governance templates by tech stack : CLAUDE.md, scoped rules, architecture docs, cost control & dev-level ad |
 | [freema/cursor-plugin-cc](https://github.com/freema/cursor-plugin-cc) | 36 | 2026-09-18 |  | Use Cursor CLI from Claude Code to delegate coding tasks to Composer 2.5+ and other Cursor models. |
+| [generalizingai/claude-animated-documentary-skill](https://github.com/generalizingai/claude-animated-documentary-skill) | 36 | 2026-11-25 |  | Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit |
 | [hugo2046/dolphindb_skill](https://github.com/hugo2046/dolphindb_skill) | 36 | 2026-09-23 |  | A Claude Skill for DolphinDB - Time series database documentation, best practices & implementation guides |
 | [joaomj/pi-claude-directsdk](https://github.com/joaomj/pi-claude-directsdk) | 36 | 2026-10-27 |  | Use Claude Code subscription as LLM provider for Pi without breaking Anthropic ToS. |
 | [luisgamas/uxnan](https://github.com/luisgamas/uxnan) | 36 | 2026-10-22 |  | Uxnan (pronounced /uʃ.nan/) is a suite of tools I built to solve a very specific problem I face as a developer: managing |
@@ -4170,6 +4201,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [Fusengine/claude-plugins](https://github.com/Fusengine/claude-plugins) | 34 | 2026-10-12 |  | Redefining development through cognitive automation and collaborative agent systems. |
 | [Genie-sa/genie-react](https://github.com/Genie-sa/genie-react) | 34 | 2026-10-26 |  | Live DevTools for your running React + TanStack app — driven from the terminal by your AI agent, through one CLI |
 | [Kimeur/duology](https://github.com/Kimeur/duology) | 34 | 2026-10-25 |  | Claude Code skills for designing, building, testing and shipping apps on iPhone Duo and iOS 27. Layout patterns, app rec |
+| [Nectiv-Digital/nectiv-claude-skills](https://github.com/Nectiv-Digital/nectiv-claude-skills) | 34 | 2026-11-02 |  | Reusable Claude Code skills by Nectiv Digital |
 | [SeoNaRu/nulnul-harness](https://github.com/SeoNaRu/nulnul-harness) | 34 | 2026-09-10 |  | A minimal, evidence-gated harness for Codex and Claude Code: reuse what works, add only what is missing, verify before e |
 | [Shweta-Mishra-ai/tokenmizer](https://github.com/Shweta-Mishra-ai/tokenmizer) | 34 | 2026-10-28 |  | Graph memory for AI agents — decisions, context, and session history that survive across every conversation. Works with |
 | [SnlperStripes/claude-account-switcher](https://github.com/SnlperStripes/claude-account-switcher) | 34 | 2026-10-27 |  | Use multiple Claude accounts in the Claude desktop app: switch in one click without the email code, keep Claude Code cha |
@@ -4211,6 +4243,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [dovvnloading/Graphlink](https://github.com/dovvnloading/Graphlink) | 33 | 2026-10-24 |  | Currently undergoing a large scale refactor as of 7-18-26 Check docs --- GraphLink (formerly Graphite) is a local-first, |
 | [girijashankarj/cursor-handbook](https://github.com/girijashankarj/cursor-handbook) | 33 | 2026-08-30 |  | Open-source rules engine for Cursor IDE — 110 rules, agents, skills, commands that give AI permanent memory of your stan |
 | [klsoen/opus-js-animations](https://github.com/klsoen/opus-js-animations) | 33 | 2026-10-03 |  | Claude Opus 5.5 directs and renders films in JavaScript: brief → sound (file, YouTube, generated, or AI voiceover) → dir |
+| [lhitches/claude-seo-skills](https://github.com/lhitches/claude-seo-skills) | 33 | 2026-12-24 |  | 60 free Claude Skills for SEO and AI search. Built by Hawk Academy + StudioHawk. Drop into Claude Desktop and run. |
 | [lj22503/awesome-finai-tools-zn](https://github.com/lj22503/awesome-finai-tools-zn) | 33 | 2026-10-26 |  | 中国金融 AI 工具全景图：Market Data MCP / 量化框架 / 券商 Skills / 金融 CLI / Python 金融库。覆盖 A股 港股 基金 期货 行情数据 量化回测 因子挖掘 舆情分析 投研。支持 OpenClaw |
 | [luckeyfaraday/Athena](https://github.com/luckeyfaraday/Athena) | 33 | 2026-10-27 |  | Athena is a desktop control surface for AI coding agents with shared project context. Built with Electron, React, and Fa |
 | [mali9527/claude-code-full-guide-for-beginners](https://github.com/mali9527/claude-code-full-guide-for-beginners) | 33 | 2026-10-04 |  | Claude Code中文零基础教程｜免费全书连读。从打开终端到整理资料、修改文档与检查结果，Mac/Windows分开讲。含Opus 5.5、Fable 5.1与模型费用说明。Free Chinese Claude Code tutori |
@@ -4353,6 +4386,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [AyeJK/phase-runner](https://github.com/AyeJK/phase-runner) | 28 | 2026-10-27 |  | Your whole product team, not just a coding agent. Plan → design → build → QA, with you as the PM who signs off. |
 | [BrianHuang813/clawd-actor](https://github.com/BrianHuang813/clawd-actor) | 28 | 2026-10-16 |  | Claude Code mod: Clawd acts out what Claude is doing, above the prompt |
 | [Fioooooooo/FylloCode](https://github.com/Fioooooooo/FylloCode) | 28 | 2026-09-24 |  | FylloCode 是一个开源桌面应用，把 Claude Code、Codex 等本地 Coding Agent 接进项目工作流。派任务、审方案、追溯每一次改动，积累下来的规范和结论，换一个 Agent 也能继承。 |
+| [IrtezaAsadRizvi/article-writing-skills](https://github.com/IrtezaAsadRizvi/article-writing-skills) | 28 | 2026-12-10 |  | Article, blog & paper writing prompts and Claude skills modelled on famous engineers and researchers. Works with Claude |
 | [Joncik91/ucai](https://github.com/Joncik91/ucai) | 28 | 2026-08-26 |  | A Claude Code plugin that solves the same problems as community frameworks (GSD, BMAD, Ralph, Agent OS) — but using the |
 | [JuneYaooo/awesome-ai-media-skills-cn](https://github.com/JuneYaooo/awesome-ai-media-skills-cn) | 28 | 2026-10-24 |  | AI 视频与自媒体领域的 Claude Code skills、Openclaw skills, MCP 服务器、AI Agent 能力精选合集 — 涵盖视频生成、多平台运营、内容自动化等。 |
 | [NicoSKOOL/rea-seo](https://github.com/NicoSKOOL/rea-seo) | 28 | 2026-11-19 |  | Free Claude skill by AI Ranking: find out why a site is outranked. Checks 5 to 10 keywords, finds the 3 real rivals, com |
@@ -4397,9 +4431,11 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [ilindaniel/impeccable-lite](https://github.com/ilindaniel/impeccable-lite) | 27 | 2026-08-01 |  | Stop agents from designing sloppy UI. Inspired by Impeccable, but without the plugin machinery. Just one SKILL.md file. |
 | [imprvhub/mcp-rss-aggregator](https://github.com/imprvhub/mcp-rss-aggregator) | 27 | 2026-10-17 |  | Model Context Protocol Server for aggregating RSS feeds in Claude Desktop |
 | [jqueryscript/anthropic-claude-timeline](https://github.com/jqueryscript/anthropic-claude-timeline) | 27 | 2026-10-22 |  | A public timeline of major Anthropic Claude model releases, product updates, and developer platform milestones. |
+| [jsath/claude-skills](https://github.com/jsath/claude-skills) | 27 | 2026-11-30 |  | Free Claude skills from my reels, plus the CLAUDE.md I run everything from. @johannships |
 | [jxpeng98/qiongli](https://github.com/jxpeng98/qiongli) | 27 | 2026-10-09 |  | 穷理证澈 Academic Research Skills: Plan the work, search the literature, draft and review manuscripts, run research code, an |
 | [k8adev/aiwkf](https://github.com/k8adev/aiwkf) | 27 | 2026-10-23 |  | Agents, skills and plugins I use daily to code with AI. A living Claude Code marketplace, also compatible with Codex. |
 | [leeguooooo/open-cross-session](https://github.com/leeguooooo/open-cross-session) | 27 | 2026-10-26 |  | Let Claude Code, Codex and Pi talk to each other: cross-session messaging that wakes AI agents on one machine or across |
+| [mardab96/ecommerce-claude-skills](https://github.com/mardab96/ecommerce-claude-skills) | 27 | 2026-12-24 |  | No description provided upstream. |
 | [mistok-wiki/chytalnia](https://github.com/mistok-wiki/chytalnia) | 27 | 2026-10-27 |  | Скіли, методики й сирі матеріали архівного пошуку по українських селах. Напрацьовано для «Містка», викладено для всіх / |
 | [novoads/agent-skills](https://github.com/novoads/agent-skills) | 27 | 2026-10-17 |  | AI video and image ads for marketers, built in Claude Code or Cursor and priced by a live estimate first. |
 | [randommonicle/claude-skills](https://github.com/randommonicle/claude-skills) | 27 | 2026-10-25 |  | Personal Claude Code engineering-guardrail skills: 46 in a four-layer architecture (hooks / norms / hubs / leaves), each |
@@ -4441,6 +4477,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [nvr0x5/claude-deck](https://github.com/nvr0x5/claude-deck) | 26 | 2026-10-19 |  | A cockpit for Claude Code: live plan bars, subagent strips, usage limits with reset countdowns, model routing and a tiny |
 | [ramyatrouny/ifrs-skill](https://github.com/ramyatrouny/ifrs-skill) | 26 | 2026-08-29 |  | IFRS accounting knowledge skill for AI coding agents — Claude Code, Codex, Cursor. Every IFRS and IAS standard, paragrap |
 | [BoSMark/BoS_OS_Start](https://github.com/BoSMark/BoS_OS_Start) | 25 | 2026-10-26 |  | Download the bootstrap agent and workshops skills to start building your very own company OS |
+| [CathyErer/reading-explorer-lesson-plan-skill](https://github.com/CathyErer/reading-explorer-lesson-plan-skill) | 25 | 2026-11-11 |  | Claude skill: turn any Reading Explorer unit PDF into a 5-file set of bilingual ESL teaching materials \| 上传 RE 单元 PDF，一键 |
 | [Cynthia-wlan9509/offline-game-revival](https://github.com/Cynthia-wlan9509/offline-game-revival) | 25 | 2026-10-27 |  | 🎮 AI agent skill that revives shut-down mobile games as fully offline memorial builds — plus a zero-token pipeline that |
 | [DevCop95/cyhber-deploy](https://github.com/DevCop95/cyhber-deploy) | 25 | 2026-10-21 |  | Security Skill ( Claude , Codex , Gemini ) |
 | [HoMuChen/tw-market-breadth-skill](https://github.com/HoMuChen/tw-market-breadth-skill) | 25 | 2026-11-06 |  | 台股市場寬度 Claude Skill：用 FinMind 把 tradermonty market-breadth-analyzer 搬到台股（上市/上櫃站上 200 日線比例 + 6 分項評分） |
@@ -4448,6 +4485,7 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [PIsberg/vibetags](https://github.com/PIsberg/vibetags) | 25 | 2026-10-27 |  | VibeTags is a Java annotation processor that acts as AI guardrails for code generation tools like Cursor, Claude, Gemini |
 | [SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) | 25 | 2026-09-29 | design, productivity | Generates images, videos, and audio for AI agents using muapi.ai across multiple generative models. |
 | [SavaSoftworks/BitFrost](https://github.com/SavaSoftworks/BitFrost) | 25 | 2026-10-27 |  | Use Codex, GLM, and other coding agents as Claude Code subagents. |
+| [Stupi9/snx-style-skills](https://github.com/Stupi9/snx-style-skills) | 25 | 2026-12-04 |  | Free Claude skills for Roblox-look "In this town" story shorts in Blender: style, camera movement and 3D bug check. |
 | [Unknown-333/awesome-data-engineering-skills](https://github.com/Unknown-333/awesome-data-engineering-skills) | 25 | 2026-08-30 |  | 36 data-engineering skills for AI coding agents — dbt, Airflow, Dagster, Prefect, Spark, Snowflake, BigQuery, Databricks |
 | [VAIBHAVSING/openghost](https://github.com/VAIBHAVSING/openghost) | 25 | 2026-08-01 |  | OpenGhost is an Agent Skill for authorized web app penetration testing: Enter lab url paste credential your agent and wa |
 | [ai4curation/curation-skills](https://github.com/ai4curation/curation-skills) | 25 | 2026-09-20 |  | Claude skills for a variety of curation and knowledge-based tasks. We currently have 3 skills included, but intend to gr |
@@ -5241,7 +5279,6 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [agenticmail/agenticmail](https://github.com/agenticmail/agenticmail) | 242 | 2026-10-21 | backend, productivity | Provides email, SMS, and voice-call infrastructure that AI agents use to send and receive real communications. |
 | [RobThePCGuy/Claude-Patent-Creator](https://github.com/RobThePCGuy/Claude-Patent-Creator) | 206 | 2026-10-26 | docs, research | MCP server and Claude Code plugin for drafting USPTO patents with prior-art search and compliance checks. |
 | [FrkAk/piyaz](https://github.com/FrkAk/piyaz) | 197 | 2026-10-23 | context, orchestration | Collaborative workspace connecting people and agents around shared engineering context via MCP. |
-| [gokalpgecekusu/artcraft-skills](https://github.com/gokalpgecekusu/artcraft-skills) | 155 | 2026-12-24 |  | ArtCraft Skills: 20 app skills plus an Artcraft router for Claude Code, Codex, Cursor, Gemini CLI and OpenCode — drive P |
 | [Berserk-hub150/skillhawk](https://github.com/Berserk-hub150/skillhawk) | 123 | 2026-12-24 |  | Catch dangerous AI agent skills before they catch you. Zero-dependency security scanner for Agent Skills, SKILL.md and M |
 | [Balanov/shim](https://github.com/Balanov/shim) | 86 | 2026-12-09 |  | Tiny local-first AI harness: any model, MCP and Agent Skills, natural-language CLI. Zero dependencies. MIT. |
 | [214140846/browser-hands](https://github.com/214140846/browser-hands) | 61 | 2026-12-24 |  | Give your AI agent hands in your own browser: Chrome extension + local MCP server. Logged-in, parallel, low CPU. |
@@ -5301,7 +5338,6 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 22,864 | 2026-10-27 | observability | Menu bar app showing usage stats for OpenAI Codex and Claude Code without requiring login. |
 | [winfunc/opcode](https://github.com/winfunc/opcode) | 22,425 | 2026-09-18 | orchestration | GUI application for Claude Code to create custom agents, manage sessions, and run background agents. |
 | [getpaseo/paseo](https://github.com/getpaseo/paseo) | 22,260 | 2026-10-28 | mobile, orchestration | Desktop and mobile app for orchestrating multiple coding agents. |
-| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | 21,632 | 2026-11-30 |  | Agent skills |
 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 20,285 | 2026-10-28 | web | Browser built for AI agents that shares your logged-in browser session for automation without extra setup. |
 | [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | 19,952 | 2026-10-27 | productivity | Unofficial Python API, CLI, and agent skill giving programmatic access to Google NotebookLM. |
 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 19,653 | 2026-12-25 |  | Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 |
@@ -5343,7 +5379,6 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | 5,915 | 2026-10-27 | marketplace | Curated directory of skills, plugins, memory providers, tools, and guides for Nous Research's Hermes Agent. |
 | [serafimcloud/21st](https://github.com/serafimcloud/21st) | 5,710 | 2026-12-24 |  | Give your agent taste: real interfaces with their code, a Taste it reads and a canvas to compare directions |
 | [paullarionov/claude-certified-architect](https://github.com/paullarionov/claude-certified-architect) | 5,638 | 2026-12-24 |  | Free practice tests for the 5 Claude certification exams: 260 explained questions, timed exams, study guide in 18 langua |
-| [mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills) | 5,600 | 2026-12-24 |  | 公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving |
 | [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) | 5,412 | 2026-10-24 | productivity | Desktop app that records a screen session and uses GitHub Copilot CLI to turn it into a reusable Agent Skill. |
 | [breaking-brake/cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio) | 5,408 | 2026-10-07 | orchestration, productivity | VS Code extension for building and managing Claude Code workflows, subagents, and slash commands. |
 | [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 4,799 | 2026-10-26 | marketplace, research | Large curated collection of agent skills for empirical research across eight social science disciplines. |
@@ -5361,7 +5396,6 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [taishi-i/awesome-ChatGPT-repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories) | 3,334 | 2026-10-25 | marketplace | Curated list of open source repositories related to ChatGPT, the OpenAI API, and Codex, searchable via skills. |
 | [KhazP/vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) | 3,196 | 2026-10-04 | planning | Templates and workflow for generating PRDs, technical designs, and MVP plans using LLMs. |
 | [microsoft/skills](https://github.com/microsoft/skills) | 3,151 | 2026-10-27 | context, docs | Provides skills, MCP servers, and custom agents to ground coding agents in Azure and Foundry SDKs. |
-| [dominikmartn/nothing-design-skill](https://github.com/dominikmartn/nothing-design-skill) | 2,970 | 2026-11-10 |  | A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial. |
 | [MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials](https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials) | 2,939 | 2026-10-22 | orchestration | Collection of tutorial notebooks on multi-agent systems, memory, planning, and reasoning loops. |
 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 2,700 | 2026-12-24 |  | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. |
 | [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) | 2,654 | 2026-10-26 | security | Scans Agent Skills for security vulnerabilities and risky behavior before installation. |
@@ -5427,8 +5461,6 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [SLEEPYBQ/MemoSync](https://github.com/SLEEPYBQ/MemoSync) | 504 | 2026-12-22 |  | Co-manage memory with your coding agent across sessions. A local workbench for Claude Code, Codex, Pi and OpenCode. |
 | [skillshield-hq/skillshield](https://github.com/skillshield-hq/skillshield) | 500 | 2026-12-24 |  | Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltration and malicious-payload patterns bef |
 | [nishimoto265/Claude-Code-Communication](https://github.com/nishimoto265/Claude-Code-Communication) | 496 | 2026-12-11 |  | Hierarchical multi-agent orchestration for Claude Code via tmux (PRESIDENT → BOSS → Workers) — built in June 2025 prior |
-| [BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) | 485 | 2026-11-14 |  | 20 free marketing skills that AI actually executes. Built for Claude Code; also works with Codex, ChatGPT, Cursor and Gr |
-| [instavm/open-skills](https://github.com/instavm/open-skills) | 456 | 2026-11-28 |  | OpenSkills: Run Claude Skills Locally using any LLM |
 | [pqthangv/AutoInternshipClaude](https://github.com/pqthangv/AutoInternshipClaude) | 453 | 2026-12-25 |  | Claude and ChatGPT skills that find internships, tailor your resume, fill applications and track them. 400 applications |
 | [isaiahagi/roblox-ai](https://github.com/isaiahagi/roblox-ai) | 449 | 2026-12-09 |  | A curated collection of Roblox UI references for Claude Code, Codex, and other AI coding assistants to study and use as |
 | [Inverx/Inverx-Lab](https://github.com/Inverx/Inverx-Lab) | 436 | 2026-12-24 |  | AI security research, custom Agent Skills (Inverx / Subtext), and reverse engineering notes. \| AI 安全研究、Agent Skill 与逆向思路 |
@@ -5438,14 +5470,11 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [pegasi-ai/reins](https://github.com/pegasi-ai/reins) | 392 | 2026-10-11 | observability, security | Monitors AI agent actions with human-in-the-loop approval and audit trails to prevent unintended actions. |
 | [mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer) | 385 | 2026-10-20 | context, observability, security | Dashboard for managing configs, skills, MCP servers, memory, sessions, and security scans across coding agents. |
 | [aerovato/container](https://github.com/aerovato/container) | 381 | 2026-10-23 | security | Runs Claude Code, Codex, and OpenCode with full permissions inside an isolated container for safety. |
-| [w95/awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) | 381 | 2026-12-14 |  | 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, |
 | [posit-dev/great-docs](https://github.com/posit-dev/great-docs) | 369 | 2026-12-25 |  | Create a beautiful and comprehensive Python project website with Great Docs |
 | [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide) | 355 | 2026-12-16 |  | AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML |
 | [JayantDevkar/claude-code-karma](https://github.com/JayantDevkar/claude-code-karma) | 336 | 2026-10-26 | observability | Dashboard for monitoring Claude Code sessions. |
 | [gendigitalinc/sage](https://github.com/gendigitalinc/sage) | 322 | 2026-10-12 | security | Lightweight detection-and-response layer that guards AI agent commands, file access, and web requests. |
 | [Mertcikla/tld](https://github.com/Mertcikla/tld) | 294 | 2026-10-28 | docs | Diagramming tool for software architecture with a frontend, backend, and CLI for CI workflows. |
-| [googlecreativelab/agent-skills](https://github.com/googlecreativelab/agent-skills) | 283 | 2026-12-14 |  | A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab. |
-| [wish-motion/skills](https://github.com/wish-motion/skills) | 283 | 2026-12-08 |  | AI Agent skills for video, motion & CC0 audio: claude-promo (horizon-arc & circle), music-mv (10 code styles), real-musi |
 | [Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude](https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude) | 276 | 2026-12-22 |  | Skill for creating a bytematching decompilation of a game with Claude |
 | [CSS-Electronics/can-bus-reverse-engineering-skills](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills) | 272 | 2026-12-18 |  | Claude Code skills for reverse-engineering CAN bus signals into DBC files using the CANsub CAN bus interface |
 | [godwit-email/godwit](https://github.com/godwit-email/godwit) | 252 | 2026-12-24 |  | Open-source, AI-native desktop email client for macOS, Windows and Linux. Your mail stays yours: data is masked locally |
@@ -5455,11 +5484,9 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [kevincarter5229/claude-code-hooks](https://github.com/kevincarter5229/claude-code-hooks) | 241 | 2026-12-24 |  | Intercepts Claude Code lifecycle events to run shell commands on edits, tool calls and prompts with Claude Code Hooks. |
 | [margaretthompson1990/claude-code-skills](https://github.com/margaretthompson1990/claude-code-skills) | 239 | 2026-12-24 |  | For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable slash-command workflows to the c |
 | [ordewell/ordewell](https://github.com/ordewell/ordewell) | 238 | 2026-12-25 |  | Open source agent orchestrator. One goal becomes an editable plan of tasks that run in parallel on Claude Code, Codex, O |
-| [YudiG12/ganeko-skills](https://github.com/YudiG12/ganeko-skills) | 234 | 2026-12-02 |  | Atomic Claude Code skills I actually use: install one or all, each does one job |
 | [sidiangongyuan/paper-figure-to-figma](https://github.com/sidiangongyuan/paper-figure-to-figma) | 234 | 2026-11-05 |  | Agent skill that rebuilds research paper figures as editable Figma vectors — native text, curves and gradients, with SVG |
 | [moi-computer/moi](https://github.com/moi-computer/moi) | 231 | 2026-12-24 |  | 💾 Moi: agent-agnostic generative UI workspace. Give your agent a skill and let it build software around itself. |
 | [motionvideohq/motionvideo.xyz](https://github.com/motionvideohq/motionvideo.xyz) | 226 | 2026-12-24 |  | A directory of AI-powered motion videos, prompts, and skills that teach coding agents motion design/graphics |
-| [streamlit/agent-skills](https://github.com/streamlit/agent-skills) | 226 | 2026-12-23 |  | Official agent skill for building Streamlit apps with Claude Code, Codex, Cursor, Gemini, Copilot, and other coding agen |
 | [OpenCognit/OpenCognit](https://github.com/OpenCognit/OpenCognit) | 225 | 2026-12-23 |  | OpenCognit Desktop — every coding agent in one window. Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side, orc |
 | [icesword0760/matou](https://github.com/icesword0760/matou) | 217 | 2026-12-24 |  | Native Rust + GPUI desktop workbench for running Claude Code, Codex, Antigravity & DSH side by side: multi-provider & ac |
 | [shraga100/claude-desktop-rtl-patch](https://github.com/shraga100/claude-desktop-rtl-patch) | 217 | 2026-12-24 |  | Hebrew & Arabic (RTL) for Claude: a patch for Claude Desktop on Windows, and a Chrome extension for claude.ai (link belo |
@@ -5480,55 +5507,43 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [galiprandi/job-seeker](https://github.com/galiprandi/job-seeker) | 161 | 2026-12-14 |  | Automate your job search with your favorite coding agent. Skills, guides, and scripts that any agent (Devin, Claude, Cur |
 | [ferhatcore/claude-codex-project-os](https://github.com/ferhatcore/claude-codex-project-os) | 154 | 2026-11-13 |  | Project management for Claude Code and Codex with shared task files, developer and QA roles, and human approvals. |
 | [notivn/AIEVv2](https://github.com/notivn/AIEVv2) | 154 | 2026-12-16 |  | Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). K |
-| [OrrrGE/cos-topconf-skill](https://github.com/OrrrGE/cos-topconf-skill) | 147 | 2026-12-04 |  | A meta-skill that distills any research domain's top-venue papers or study materials into an anti-defensive, mechanicall |
 | [aaditya-v-more/claude-graft](https://github.com/aaditya-v-more/claude-graft) | 145 | 2026-12-24 |  | Run multiple Claude Desktop accounts side by side on Mac or Windows, and share their usage so Claude Code can carry on w |
 | [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills) | 143 | 2026-12-24 |  | An index of Claude and agent skills for academic work, from literature search to peer review. Organized by where each sk |
 | [junbolian/Academic-Humanizer](https://github.com/junbolian/Academic-Humanizer) | 143 | 2026-10-21 |  | Agent skill that removes AI tone from academic writing in English and Chinese, and verifies that every number, equation, |
-| [scholay-academic/skills](https://github.com/scholay-academic/skills) | 132 | 2026-12-11 |  | A curated, links-only index of open-source agent skills for research, arranged by Scholay Workbench's tasks. 科研 AI Skill |
 | [naomimetzger/cookbook](https://github.com/naomimetzger/cookbook) | 118 | 2026-12-08 |  | 10 free editing recipes for Claude Code and Codex. Tasteful talking-head edits, one effect at a time: a still first, and |
-| [cjh-solver/MathModeling-Skills-Arsenal](https://github.com/cjh-solver/MathModeling-Skills-Arsenal) | 114 | 2026-11-20 |  | 面向数学建模竞赛的 AI Agent 技能集：读题建模、求解、可视化、论文写作与终稿评审。35 skills for CUMCM / MCM / ICM. |
-| [larchanka/skills](https://github.com/larchanka/skills) | 114 | 2026-12-24 |  | This repository is a collection of independent skills and tools for software development and automation. Each skill is a |
 | [nwverse/claude-codex](https://github.com/nwverse/claude-codex) | 112 | 2026-12-20 |  | Remote-mode adapter that lets the Codex desktop app talk to Claude Code through the native Codex app-server protocol |
 | [LinklyAI/awesome-ai-design-skills](https://github.com/LinklyAI/awesome-ai-design-skills) | 108 | 2026-12-21 |  | Find design skills for Claude Code, Codex and Cursor. Try live demos before you install. 11 categories, updated weekly. |
-| [pkid9212/pixelbanana-skills](https://github.com/pkid9212/pixelbanana-skills) | 108 | 2026-12-14 |  | Claude Code skills for exact-size pixel art and sprite sheets with Nano Banana (Gemini) |
 | [LCY000/zh-tw-writing](https://github.com/LCY000/zh-tw-writing) | 106 | 2026-12-16 |  | 讓 AI 寫出的中文讀起來像人寫的，像是減少分號和句號出現頻率、避開 AI 腔和翻譯腔等功能，附檢查腳本。支援 Claude、Codex 與 ChatGPT。 |
 | [novadeck-org/novadeck](https://github.com/novadeck-org/novadeck) | 106 | 2026-12-24 |  | Run a bunch of coding agents at once and actually keep up with them. Claude Code, Codex, Antigravity, OpenCode and Pi, i |
 | [hystax/optscale-kompressor](https://github.com/hystax/optscale-kompressor) | 105 | 2026-12-24 |  | Cut Codex and Claude Code API bills 20%+ (Terminal-Bench 2.1) without breaking the prompt cache - or get more context ro |
-| [adamentwistle/fable-skills](https://github.com/adamentwistle/fable-skills) | 101 | 2026-11-24 |  | 39 engineering-discipline skills with a blind-graded benchmark: opus 5 loaded with them matched fable 5.1 running bare. |
 | [EvoLinkAI/awesome-claude-fable-5-2-use-cases](https://github.com/EvoLinkAI/awesome-claude-fable-5-2-use-cases) | 96 | 2026-11-19 |  | Curated Claude Fable 5.2 use cases, tutorials, integrations, demos, and benchmark evidence with source links and multili |
 | [FammasMaz/pi-claude-code-ui](https://github.com/FammasMaz/pi-claude-code-ui) | 96 | 2026-12-22 |  | Claude Code style UI for pi: one-line tool groups, syntax-highlighted diffs, an activity spinner, and colors from your t |
 | [GenesisAgentInfra/genesis](https://github.com/GenesisAgentInfra/genesis) | 96 | 2026-12-01 |  | Turn your codebase into a business flow map and see which of your coding agent's changes are untested or risky. Genesis |
 | [mattward5500/fusion-modeling-agent](https://github.com/mattward5500/fusion-modeling-agent) | 95 | 2026-12-22 |  | Claude skill and Autodesk Fusion assembly reference workflow |
 | [omergocmen/ai-video-edit-workflow](https://github.com/omergocmen/ai-video-edit-workflow) | 94 | 2026-11-04 |  | Yapay zeka ile video edit: formu doldur, brif otomatik hazırlansın. Claude Code, Codex veya Gemini CLI videoyu analiz ed |
-| [pedrojaques99/visant-skills-public](https://github.com/pedrojaques99/visant-skills-public) | 93 | 2026-12-10 |  | Skills de Claude Code da Visant: auditoria de UI anti-slop, motion, frontend, copy. Com detectores executáveis. |
 | [bozdemir/claude-usage-widget](https://github.com/bozdemir/claude-usage-widget) | 92 | 2026-12-15 |  | Your Claude Code limits, always in sight: an always-on-top desktop widget for session and weekly usage, live cost and bu |
 | [escoffier-labs/brigadestack](https://github.com/escoffier-labs/brigadestack) | 91 | 2026-12-24 |  | Run agents anywhere. Give them a shared memory. BrigadeStack helps coding agents pick up each other’s work and keep that |
 | [Zane456/PCB-Agent-Teams](https://github.com/Zane456/PCB-Agent-Teams) | 90 | 2026-12-23 |  | AI agents that design KiCad circuit boards: part selection, wired schematics, PCB layout and routing, SPICE/DRC/EMC revi |
 | [kjagsadvisors/keeran.ai](https://github.com/kjagsadvisors/keeran.ai) | 89 | 2026-12-23 |  | Free Claude Code skills by Keeran (Keeran Jagadesan, @keeran.ai) that make finished assets: video sales letters, lead ma |
-| [ronkenx9/motion-library-skill](https://github.com/ronkenx9/motion-library-skill) | 86 | 2026-12-18 |  | An agent skill for Claude Code and Codex: study great motion design, then invent original work instead of copying refere |
 | [soyenriquerocha/skill-vault](https://github.com/soyenriquerocha/skill-vault) | 85 | 2026-12-10 |  | Your personal skill library for Claude Code. Organize, analyze, and search skills with built-in security analysis. Zero |
 | [lisresearchgroup/math-rsi](https://github.com/lisresearchgroup/math-rsi) | 83 | 2026-12-24 |  | MathRSI - A self-improving agent harness for mathematical discovery and proof: shared 5-stage research loop, domain plug |
 | [jiangjin1999/awesome-multimodal-agentic-coding](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) | 80 | 2026-12-25 |  | A curated list of 640+ papers and tools on multimodal coding agents: visual feedback → models as tools → bridging digita |
 | [tsylvester/paynless](https://github.com/tsylvester/paynless) | 80 | 2026-12-24 |  | Paynless \| Build Better Software Faster |
 | [sadilek/obeya](https://github.com/sadilek/obeya) | 79 | 2026-12-23 |  | A spatial workspace for directing AI coding agents like an engineering director |
 | [Agentic-System-Lab/harness-relay](https://github.com/Agentic-System-Lab/harness-relay) | 76 | 2026-12-25 |  | Built for AI-native users. A local workspace where the real Claude Code, Codex, Grok, Antigravity, Copilot and Muse Code |
-| [lsj4232/KR_PATENT_SKILL](https://github.com/lsj4232/KR_PATENT_SKILL) | 76 | 2026-11-20 |  | 한국 변리사 실무를 위한 Claude 스킬 모음 — 발명자 미팅부터 한국 특허 명세서 작성, docx 출력까지 |
 | [kothari-nikunj/nock](https://github.com/kothari-nikunj/nock) | 74 | 2026-11-24 |  | Nock — pressure-test your pitch before you take the shot. A VC's real questions as a Claude skill, plus a playbook to bu |
 | [anefzaoui/ai-rulebook](https://github.com/anefzaoui/ai-rulebook) | 72 | 2026-12-23 |  | Rules and prompts for AI coding assistants and agents, learned from their mistakes: work rules for one assistant, and on |
 | [leo-kling/herdr-director](https://github.com/leo-kling/herdr-director) | 72 | 2026-12-24 |  | Director, a Herdr mod: you direct, your AI team delivers. One lead (Claude Code or Codex) splits the work into tickets, |
 | [AlexErrant/claude-code-no-email](https://github.com/AlexErrant/claude-code-no-email) | 71 | 2026-10-29 |  | Claude Code plugin that drops your email address from the context Claude Code attaches to conversations |
 | [skillland-io/skill-validator](https://github.com/skillland-io/skill-validator) | 71 | 2026-12-19 |  | Lint SKILL.md agent skills for Claude Code, Codex and Cursor. Every rule quotes the official source it relies on. |
 | [Fractera/web4-node-starter-kit](https://github.com/Fractera/web4-node-starter-kit) | 70 | 2026-12-24 |  | AI agentic workspace you host yourself: an open source AI agent architecture with an orchestrator, microservices with th |
-| [robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills) | 69 | 2026-11-10 |  | Five free Claude Code skills for direct response copywriting — by Rob Palmer. Companion to robpalmer.com/blog/claude-cod |
 | [AlanBacker/audio-flyover-geolocation](https://github.com/AlanBacker/audio-flyover-geolocation) | 68 | 2026-11-04 |  | Locate where a recording was made from the Doppler curves of aircraft in its background, matched against ADS-B history. |
-| [ishwarjha/claude-marketing-research-skill](https://github.com/ishwarjha/claude-marketing-research-skill) | 68 | 2026-11-08 |  | An awesome Claude skill for structured marketing research system. Covers competitor analysis, avatar profiling, position |
 | [o8-run/o8](https://github.com/o8-run/o8) | 68 | 2026-12-23 |  | The review and merge layer for coding agents. Your agents write the code; o8 reviews it, sends it back until it's right, |
 | [herunan/herdr-over9k](https://github.com/herunan/herdr-over9k) | 67 | 2026-12-22 |  | Maximise your agentic productivity and visibility. A Herdr layout: every project, agent and computer in one view, an iOS |
 | [eaonlabs/eaon-desktop](https://github.com/eaonlabs/eaon-desktop) | 66 | 2026-12-23 |  | An AI desktop app that runs on your own keys. Chat with any model, let always-on Workers take jobs off your plate, and r |
 | [lcestou/dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | 65 | 2026-12-24 |  | Claude Code for dsh (DeepSeek Harness): runs your logged-in Claude Code CLI as a model provider, with live models, sessi |
 | [openreachtech/hora-boilerplate](https://github.com/openreachtech/hora-boilerplate) | 64 | 2026-12-23 |  | Build a web app from a spec with Claude Code — feature by feature, through 18 checkpoints. By Open Reach Tech. |
 | [delphicleancode/delphi-spec-kit](https://github.com/delphicleancode/delphi-spec-kit) | 63 | 2026-12-14 |  | An opinionated ecosystem of rules, skills, and steerings to elevate Delphi development to a state-of-the-art level with |
-| [next-token-tv/next-token-skill](https://github.com/next-token-tv/next-token-skill) | 63 | 2026-11-12 |  | 让 AI Agent 检索 Next Token｜词元之外 播客的 Skill：回答 AI 问题时引用主理人观点，并附 B 站 / YouTube 时间戳直跳链接 |
 | [cavaleiro-ai/projetor-hy320-mini-otimizador](https://github.com/cavaleiro-ai/projetor-hy320-mini-otimizador) | 62 | 2026-11-12 |  | Deixa o projetor HY320 Mini (Android 11, Allwinner H713) mais rapido pela rede Wi-Fi com ADB: scripts reversiveis, tutor |
 | [Othmane-Khadri/gtm-engineer-playbook](https://github.com/Othmane-Khadri/gtm-engineer-playbook) | 61 | 2026-11-19 |  | 10 installable Claude Code skills that turn your terminal into a GTM command center. ICP building, signal scanning, lead |
 | [heptameta/heptabase-explainer-studio](https://github.com/heptameta/heptabase-explainer-studio) | 59 | 2026-11-15 |  | Turn any material into explainer videos, with your coding agent. |
@@ -5536,43 +5551,33 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [farisbasha/pacegate](https://github.com/farisbasha/pacegate) | 58 | 2026-12-24 |  | Claude Code budgets and usage dashboard for teams: per-developer spend limits, model rules, live dashboard. Self-hosted, |
 | [openreachtech/hora-core](https://github.com/openreachtech/hora-core) | 56 | 2026-12-23 |  | Hora kit core modules |
 | [cresohq/cresoedit](https://github.com/cresohq/cresoedit) | 54 | 2026-12-25 |  | Native code editor for macOS, Linux and Windows in Rust/GPUI with built-in Claude Code, Codex, Cursor, OpenCode, Copilot |
-| [j4flmao/agent-skills](https://github.com/j4flmao/agent-skills) | 54 | 2026-11-17 |  | 587 fact-checked agent skills (SKILL.md) for Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf, OpenCode and Amp. Se |
 | [thomasog/multi-claude](https://github.com/thomasog/multi-claude) | 52 | 2026-12-14 |  | Run multiple Claude Desktop accounts side by side: work + personal, each with its own sign-in, icon, taskbar button and |
 | [Tyrion-hb/page-aligned-paper-translation](https://github.com/Tyrion-hb/page-aligned-paper-translation) | 51 | 2026-10-28 |  | Claude Skill：把论文 PDF 翻译成与原文逐页对应的中文 PDF / Page-aligned paper translation skill for Claude |
 | [gtbuchanan/claude-code-termux](https://github.com/gtbuchanan/claude-code-termux) | 50 | 2026-12-22 |  | Run Claude Code natively on Termux/Android (aarch64) — launcher package that downloads + ELF-patches Anthropic's linux-a |
 | [theRizwan/community-claude-code](https://github.com/theRizwan/community-claude-code) | 50 | 2026-12-14 |  | Local proxy that connects Claude Code and other coding agents to any OpenAI-compatible AI provider. with streaming, tool |
-| [Neelshah1810/Claude-Video-Skills](https://github.com/Neelshah1810/Claude-Video-Skills) | 48 | 2026-10-03 |  | 11 Claude skills that make professional motion-graphics videos (launch films, explainers, social ads, data stories) as H |
 | [sam-siavoshian/claude-code-g2](https://github.com/sam-siavoshian/claude-code-g2) | 47 | 2026-11-17 |  | Run Claude Code from your Even Realities G2 AR glasses. Voice-first, hands-free, billed against your Claude Max subscrip |
 | [betahope/cofounder-team](https://github.com/betahope/cofounder-team) | 46 | 2026-12-22 |  | An AI co-founder team for startup founders: sales, product, creative, fundraising and tech, plus pitch deck and applicat |
 | [xxyshawn-creator/yuge-overseas-sales-research](https://github.com/xxyshawn-creator/yuge-overseas-sales-research) | 46 | 2026-12-19 |  | 雨哥出品 · 海外销售公司调研 Claude Skill · 按「五看六定」生成调研报告 · 适用于客户拜访 / 代理商尽调 / 竞品分析 / 新市场进入 / 求职面试 |
-| [Liamrjohnston/hook-master-skill](https://github.com/Liamrjohnston/hook-master-skill) | 45 | 2026-10-25 |  | A Claude skill suite that critiques and fixes your short-video hook. Paste the link into Claude Code and say: Clone this |
 | [AiTooltip/uxui-workflow](https://github.com/AiTooltip/uxui-workflow) | 44 | 2026-11-05 |  | A Claude skill that takes a product idea from requirements to finished UI: requirements, UX (double diamond), then UI in |
 | [RazinAleksandr/real-app](https://github.com/RazinAleksandr/real-app) | 43 | 2026-12-22 |  | The open-source agentic IDE for Claude Code and Codex. Run agents side by side, see on a live Map who is working and who |
 | [aws-samples/bedrock-claude-codecoach](https://github.com/aws-samples/bedrock-claude-codecoach) | 43 | 2026-11-07 |  | No description provided upstream. |
 | [tdimino/minoan-starter-kit](https://github.com/tdimino/minoan-starter-kit) | 42 | 2026-12-15 |  | A curated ~/.claude/ configuration for professional development workflows — 90+ skills, 46 hooks, and CLI tools |
-| [PHANTOMTONYT/motion-design-skills](https://github.com/PHANTOMTONYT/motion-design-skills) | 41 | 2026-10-15 |  | Five animation styles as Claude skills: 3D toy, kinetic type, hand-drawn cartoon, system diagrams, data charts. Describe |
 | [PacktPublishing/Build-with-Claude-Code](https://github.com/PacktPublishing/Build-with-Claude-Code) | 41 | 2026-09-28 |  | From zero to deployed apps with AI-assisted development |
 | [tsuru0805/idea-to-merge](https://github.com/tsuru0805/idea-to-merge) | 41 | 2026-12-15 |  | 从想法到落地开发流程 + codex 审查自动化开发模板 |
-| [berlified/video-skills](https://github.com/berlified/video-skills) | 39 | 2026-12-15 |  | A collection of three production-ready Claude Skills for creating vertical (9:16) explainer videos in distinct visual st |
-| [rdoser13/free-claude-skills](https://github.com/rdoser13/free-claude-skills) | 39 | 2026-12-20 |  | Free Claude marketing skills for Claude Code by Ryan Doser: 16 MIT-licensed skills for SEO, keyword research, CRO, landi |
 | [dokyit/Trek](https://github.com/dokyit/Trek) | 38 | 2026-12-25 |  | Trek ADE: a free, open-source desktop app that runs Claude Code, Codex, OpenCode, Cursor, Copilot and any ACP agent, plu |
 | [vkorost/weekend-diy-book](https://github.com/vkorost/weekend-diy-book) | 38 | 2026-11-03 |  | Claude Code: The Definitive Guide to Agentic Development — a technical book written in one weekend by AI, free EPUB/PDF |
 | [yoanbernabeu/agentic-squad](https://github.com/yoanbernabeu/agentic-squad) | 38 | 2026-12-25 |  | A software factory that knows when to stop: an open source kit that turns your GitHub repo into a night shift of AI agen |
 | [SKZL-AI/boris-cherny-claude-code-playbook](https://github.com/SKZL-AI/boris-cherny-claude-code-playbook) | 37 | 2026-12-24 |  | 132 Claude Code tips from Boris Cherny (Head of Claude Code, Anthropic) — curated, German-language, auto-updated 2-3x da |
-| [Ootto-AI/claude-virality-skill](https://github.com/Ootto-AI/claude-virality-skill) | 36 | 2026-10-14 |  | The Claude skill that ran an Instagram page to 3.5M views: hooks that do something extraordinary in the first 3 seconds, |
 | [Orizon-eu/claude-code-pentest](https://github.com/Orizon-eu/claude-code-pentest) | 36 | 2026-12-21 |  | 6 Claude Code skills that automate the entire pentest lifecycle. From recon to exploit chains to bug bounty reports — ju |
 | [Sigillion-AI/sigillion](https://github.com/Sigillion-AI/sigillion) | 36 | 2026-11-22 |  | Lossless, local, provable memory for AI agents: every Claude Code session kept on your own computer, word for word, comp |
-| [generalizingai/claude-animated-documentary-skill](https://github.com/generalizingai/claude-animated-documentary-skill) | 36 | 2026-11-25 |  | Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit |
 | [kumamaki/Claude-Code-Personalities](https://github.com/kumamaki/Claude-Code-Personalities) | 36 | 2026-12-12 |  | Dynamic Kaomoji personalities for Claude Code's statusline that change based on what Claude is doing |
 | [kagamiurayama/claude-code-roof-mod](https://github.com/kagamiurayama/claude-code-roof-mod) | 35 | 2026-10-02 |  | 用 Claude Mods 给 Claude Code 换屋顶：不改二进制，把系统提示和英文提醒换成你自己的字（2.1.287+） |
 | [Er2oneousbit/claude-code-game-kit](https://github.com/Er2oneousbit/claude-code-game-kit) | 34 | 2026-12-23 |  | Claude Code Game Kit: start a game with Claude Code already set up |
 | [Halfcycle-AI/halfcycle-cli](https://github.com/Halfcycle-AI/halfcycle-cli) | 34 | 2026-12-20 |  | A full software team of AI agents (analyst, architect, engineers, reviewers, testers) and the workflow that runs it, ins |
-| [Nectiv-Digital/nectiv-claude-skills](https://github.com/Nectiv-Digital/nectiv-claude-skills) | 34 | 2026-11-02 |  | Reusable Claude Code skills by Nectiv Digital |
 | [chenxingqiang/Claude-LLM-Gateway](https://github.com/chenxingqiang/Claude-LLM-Gateway) | 34 | 2026-12-12 |  | Claude LLM Gateway is an intelligent API gateway that provides a unified multi-model LLM interface for Claude Code and o |
 | [ericwang915/agent-hive](https://github.com/ericwang915/agent-hive) | 34 | 2026-12-05 |  | 🐝 One Queen, many bees: an open-source Mac app that turns Claude Code, Codex, Gemini CLI and Cursor Agent into a hive. |
 | [gvbytes/BlueSki](https://github.com/gvbytes/BlueSki) | 34 | 2026-12-24 |  | Free, open-source macOS alternative to OpenAI's Skydive, built natively in Swift and Rust. Works with Antigravity, Codex |
 | [anton-abyzov/persi](https://github.com/anton-abyzov/persi) | 33 | 2026-12-25 |  | One SI for all your work. SI = super intelligence: the models you already use, working as one. Persi runs Claude Code, C |
-| [lhitches/claude-seo-skills](https://github.com/lhitches/claude-seo-skills) | 33 | 2026-12-24 |  | 60 free Claude Skills for SEO and AI search. Built by Hawk Academy + StudioHawk. Drop into Claude Desktop and run. |
 | [Minnzen/claude-code-kit](https://github.com/Minnzen/claude-code-kit) | 32 | 2026-10-12 |  | Terminal UI toolkit inspired by Claude Code — 25+ React components for building rich CLIs, AI agents, and dashboards |
 | [SyedAliAsghar-512/claude-buddy](https://github.com/SyedAliAsghar-512/claude-buddy) | 32 | 2026-12-02 |  | Claude Buddy: a free, open-source companion for Claude Code on Mac and Windows. Live status, every slash command one cli |
 | [a-samy-consultancy/claude-code-setup-kit](https://github.com/a-samy-consultancy/claude-code-setup-kit) | 32 | 2026-10-22 |  | Turn Claude Code into a disciplined build team in 10 minutes. One file, any project. Built by Abdo Samy. |
@@ -5583,20 +5588,15 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [rigour-labs/rigour](https://github.com/rigour-labs/rigour) | 31 | 2026-12-24 |  | Briefs Claude Code, Cursor and Codex before they edit — cited lessons from your team's reviews, checks before push, a Gi |
 | [opentandem/opentandem](https://github.com/opentandem/opentandem) | 30 | 2026-11-05 |  | Mobile remote control for AI coding agents on your own computer. Works with Claude Code, Codex, OpenCode, Gemini CLI, Cu |
 | [TH060419/gatherthread](https://github.com/TH060419/gatherthread) | 29 | 2026-12-08 |  | GatherThread 共序：本地 AI 编程 Agent 多人联机协作、实时共享上下文。Self-hostable collaboration for local AI coding agents, Codex Desktop conn |
-| [IrtezaAsadRizvi/article-writing-skills](https://github.com/IrtezaAsadRizvi/article-writing-skills) | 28 | 2026-12-10 |  | Article, blog & paper writing prompts and Claude skills modelled on famous engineers and researchers. Works with Claude |
 | [IskakovDamir/apple-motion](https://github.com/IskakovDamir/apple-motion) | 28 | 2026-09-29 |  | Claude skill for Apple-style kinetic typography recaps in Remotion, built from frame-accurate measurements of Apple reca |
 | [Samarth0211/claude-skills-free](https://github.com/Samarth0211/claude-skills-free) | 28 | 2026-12-04 |  | 50 free Claude Code skills. Drop them into ~/.claude/skills/. The full catalogue (845 verified skills plus 1,555 free co |
 | [rokartur/agent](https://github.com/rokartur/agent) | 28 | 2026-12-25 |  | simple af possible coding harness |
 | [umage-ai/CodeShellManager](https://github.com/umage-ai/CodeShellManager) | 28 | 2026-12-22 |  | Workspace manager for AI coding shells and agents. |
-| [jsath/claude-skills](https://github.com/jsath/claude-skills) | 27 | 2026-11-30 |  | Free Claude skills from my reels, plus the CLAUDE.md I run everything from. @johannships |
 | [majiayu000/claude-skill-registry-core](https://github.com/majiayu000/claude-skill-registry-core) | 27 | 2026-12-24 |  | Source pipeline for Claude Skills Registry: discovery, archive validation, search indexes, and static skill guides |
-| [mardab96/ecommerce-claude-skills](https://github.com/mardab96/ecommerce-claude-skills) | 27 | 2026-12-24 |  | No description provided upstream. |
 | [markpitt/claude-skills](https://github.com/markpitt/claude-skills) | 27 | 2026-12-04 |  | Index of my Claude Agent Skills: a catalogue of seven skill groups, release zips for every skill, the shared validator a |
 | [MartinGeltl21/build-crew](https://github.com/MartinGeltl21/build-crew) | 26 | 2026-11-05 |  | A crew of colored multiplayer cursors builds your page on load. Claude skill + dependency-free script, MIT. |
 | [Weifeng2Wu/paper-story](https://github.com/Weifeng2Wu/paper-story) | 26 | 2026-12-17 |  | A Claude skill for writing ML papers, distilled from 2,444 oral and spotlight papers at AAAI, ACL, CVPR, ICLR and ICML 2 |
 | [vanssata/jetbrains-claude-subscription](https://github.com/vanssata/jetbrains-claude-subscription) | 26 | 2026-12-22 |  | Unofficial JetBrains plugin: adds a Claude Subscription (Pro/Max) ACP agent to the AI Assistant chat agent picker |
-| [CathyErer/reading-explorer-lesson-plan-skill](https://github.com/CathyErer/reading-explorer-lesson-plan-skill) | 25 | 2026-11-11 |  | Claude skill: turn any Reading Explorer unit PDF into a 5-file set of bilingual ESL teaching materials \| 上传 RE 单元 PDF，一键 |
-| [Stupi9/snx-style-skills](https://github.com/Stupi9/snx-style-skills) | 25 | 2026-12-04 |  | Free Claude skills for Roblox-look "In this town" story shorts in Blender: style, camera movement and 3D bug check. |
 | [avifenesh/claucode.nvim](https://github.com/avifenesh/claucode.nvim) | 25 | 2026-10-31 |  | A Neovim bridge plugin for Claude Code CLI, providing seamless integration between your editor and Claude's AI capabilit |
 
 ## Recently flagged
