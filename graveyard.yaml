@@ -1,10 +1,25 @@
 version: 1
 entries:
+  - id: CatEacc/vps-xray-runbook
+    name: vps-xray-runbook
+    url: https://github.com/CatEacc/vps-xray-runbook
+    reason: offtopic
+    removed: 2026-12-25
   - id: CherryHQ/cherry-studio
     name: cherry-studio
     url: https://github.com/CherryHQ/cherry-studio
     reason: offtopic
     removed: 2026-08-07
+  - id: Continuum-AI-Corp/OrcaPromptVault
+    name: OrcaPromptVault
+    url: https://github.com/Continuum-AI-Corp/OrcaPromptVault
+    reason: blocked
+    removed: 2026-12-25
+  - id: Misakago/langcore-live2d-studio
+    name: langcore-live2d-studio
+    url: https://github.com/Misakago/langcore-live2d-studio
+    reason: offtopic
+    removed: 2026-12-25
   - id: Natively-AI-assistant/natively-cluely-ai-assistant
     name: natively-cluely-ai-assistant
     url: https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant
@@ -15,11 +30,131 @@ entries:
     url: https://github.com/Piebald-AI/claude-code-system-prompts
     reason: blocked
     removed: 2026-08-06
+  - id: Ryze-AI-Adgent/ahrefs-claude-skills
+    name: ahrefs-claude-skills
+    url: https://github.com/Ryze-AI-Adgent/ahrefs-claude-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/claude-backlink-skills
+    name: claude-backlink-skills
+    url: https://github.com/Ryze-AI-Adgent/claude-backlink-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/conversion-tracking-skills
+    name: conversion-tracking-skills
+    url: https://github.com/Ryze-AI-Adgent/conversion-tracking-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/facebook-ads-mcp
+    name: facebook-ads-mcp
+    url: https://github.com/Ryze-AI-Adgent/facebook-ads-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/google-ads-skills
+    name: google-ads-skills
+    url: https://github.com/Ryze-AI-Adgent/google-ads-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/google-analytics-mcp
+    name: google-analytics-mcp
+    url: https://github.com/Ryze-AI-Adgent/google-analytics-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/google-business-profile-mcp
+    name: google-business-profile-mcp
+    url: https://github.com/Ryze-AI-Adgent/google-business-profile-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/google-search-console-mcp
+    name: google-search-console-mcp
+    url: https://github.com/Ryze-AI-Adgent/google-search-console-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/linkedin-ads-mcp
+    name: linkedin-ads-mcp
+    url: https://github.com/Ryze-AI-Adgent/linkedin-ads-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/marketing-engineering-skills
+    name: marketing-engineering-skills
+    url: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/meta-ad-library-mcp
+    name: meta-ad-library-mcp
+    url: https://github.com/Ryze-AI-Adgent/meta-ad-library-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/meta-ads-skills
+    name: meta-ads-skills
+    url: https://github.com/Ryze-AI-Adgent/meta-ads-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/microsoft-ads-mcp
+    name: microsoft-ads-mcp
+    url: https://github.com/Ryze-AI-Adgent/microsoft-ads-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/ppc-mcp
+    name: ppc-mcp
+    url: https://github.com/Ryze-AI-Adgent/ppc-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/reddit-ads-mcp
+    name: reddit-ads-mcp
+    url: https://github.com/Ryze-AI-Adgent/reddit-ads-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/semrush-claude-skills
+    name: semrush-claude-skills
+    url: https://github.com/Ryze-AI-Adgent/semrush-claude-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/seo-skills
+    name: seo-skills
+    url: https://github.com/Ryze-AI-Adgent/seo-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/shopify-ads-skills
+    name: shopify-ads-skills
+    url: https://github.com/Ryze-AI-Adgent/shopify-ads-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/shopify-mcp
+    name: shopify-mcp
+    url: https://github.com/Ryze-AI-Adgent/shopify-mcp
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/social-media-claude-skills
+    name: social-media-claude-skills
+    url: https://github.com/Ryze-AI-Adgent/social-media-claude-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/technical-seo-claude-skills
+    name: technical-seo-claude-skills
+    url: https://github.com/Ryze-AI-Adgent/technical-seo-claude-skills
+    reason: duplicate
+    removed: 2026-12-25
+  - id: Ryze-AI-Adgent/tiktok-ads-mcp
+    name: tiktok-ads-mcp
+    url: https://github.com/Ryze-AI-Adgent/tiktok-ads-mcp
+    reason: duplicate
+    removed: 2026-12-25
   - id: asgeirtj/system_prompts_leaks
     name: system_prompts_leaks
     url: https://github.com/asgeirtj/system_prompts_leaks
     reason: blocked
     removed: 2026-08-06
+  - id: bytedoger/awesome-OpenPrice
+    name: awesome-OpenPrice
+    url: https://github.com/bytedoger/awesome-OpenPrice
+    reason: offtopic
+    removed: 2026-12-25
+  - id: casoukmilert/claude-code-jailbreak
+    name: claude-code-jailbreak
+    url: https://github.com/casoukmilert/claude-code-jailbreak
+    reason: blocked
+    removed: 2026-12-25
   - id: chatboxai/chatbox
     name: chatbox
     url: https://github.com/chatboxai/chatbox
@@ -55,6 +190,11 @@ entries:
     url: https://github.com/jeecgboot/JeecgBoot
     reason: offtopic
     removed: 2026-08-07
+  - id: kingcharleslzy-ai/DSH-Spicy
+    name: DSH-Spicy
+    url: https://github.com/kingcharleslzy-ai/DSH-Spicy
+    reason: offtopic
+    removed: 2026-12-25
   - id: kubesphere/kubesphere
     name: kubesphere
     url: https://github.com/kubesphere/kubesphere
@@ -70,11 +210,51 @@ entries:
     url: https://github.com/metalbear-co/mirrord
     reason: offtopic
     removed: 2026-08-07
+  - id: nirholas/crypto-data-aggregator
+    name: crypto-data-aggregator
+    url: https://github.com/nirholas/crypto-data-aggregator
+    reason: offtopic
+    removed: 2026-12-25
+  - id: nirholas/crypto-market-data
+    name: crypto-market-data
+    url: https://github.com/nirholas/crypto-market-data
+    reason: offtopic
+    removed: 2026-12-25
+  - id: nirholas/crypto-vision
+    name: crypto-vision
+    url: https://github.com/nirholas/crypto-vision
+    reason: offtopic
+    removed: 2026-12-25
+  - id: nirholas/cryptocurrency.cv
+    name: cryptocurrency.cv
+    url: https://github.com/nirholas/cryptocurrency.cv
+    reason: offtopic
+    removed: 2026-12-25
+  - id: nirholas/kol-quest
+    name: kol-quest
+    url: https://github.com/nirholas/kol-quest
+    reason: offtopic
+    removed: 2026-12-25
+  - id: nirholas/w3ag
+    name: w3ag
+    url: https://github.com/nirholas/w3ag
+    reason: offtopic
+    removed: 2026-12-25
   - id: rowboatlabs/rowboat
     name: rowboat
     url: https://github.com/rowboatlabs/rowboat
     reason: offtopic
     removed: 2026-08-07
+  - id: shuishuipingan/qoder2api-hub
+    name: qoder2api-hub
+    url: https://github.com/shuishuipingan/qoder2api-hub
+    reason: offtopic
+    removed: 2026-12-25
+  - id: techjarves/open-claude-code-termux
+    name: open-claude-code-termux
+    url: https://github.com/techjarves/open-claude-code-termux
+    reason: blocked
+    removed: 2026-12-25
   - id: tinyplex/tinybase
     name: tinybase
     url: https://github.com/tinyplex/tinybase
@@ -90,3 +270,13 @@ entries:
     url: https://github.com/xonsh/xonsh
     reason: offtopic
     removed: 2026-08-07
+  - id: xuliang2024/lowb
+    name: lowb
+    url: https://github.com/xuliang2024/lowb
+    reason: offtopic
+    removed: 2026-12-25
+  - id: yjl9903/AnimeGarden
+    name: AnimeGarden
+    url: https://github.com/yjl9903/AnimeGarden
+    reason: offtopic
+    removed: 2026-12-25
