@@ -8,6 +8,11 @@ permissions:
   contents: write
   pull-requests: write
 
+# The branch below is rebuilt from main on every run, so two runs at once would
+# overwrite each other.
+concurrency:
+  group: discover
+
 jobs:
   discover:
     runs-on: ubuntu-latest
@@ -27,23 +32,30 @@ jobs:
           # all, so validate would never run and the auto-merge below would
           # never fire.
           token: ${{ secrets.PAT_TOKEN }}
+          # One fixed branch, so there is one rolling PR that each run updates.
+          # Every run diffs against main, which means a timestamped branch
+          # repeats everything still unmerged from the day before.
           branch: bot/discover
-          branch-suffix: timestamp
           title: "feat: new candidate entries"
           body: |
-            Candidates that cleared the inclusion bar (>=25 stars, not archived,
-            not a mirror of proprietary source).
+            Candidates that cleared the inclusion bar: at least 25 stars, pushed
+            within 90 days, not archived, not a fork, licensed, not a mirror of
+            proprietary source, and shipping a SKILL.md or plugin manifest or
+            documented for the harness.
 
-            Auto-merges when checks pass. Everything lands as `kind: skill` with
-            empty tags; fix kind/tags/summaries in a follow-up if needed.
+            This PR is rebuilt from main once a day, so do not push to it. To
+            keep a repo out for good, add it to `graveyard.yaml` on main.
+
+            Auto-merges when checks pass. `kind` is inferred from the files and
+            tags are empty; summaries are the upstream description.
           commit-message: "feat: new candidate entries"
           labels: automated
-      # Auto-merge only the PR this job just opened: a bot/discover-* branch
+      # Auto-merge only the PR this job just opened: the bot/discover branch
       # authored by the repo owner's PAT. Contributor PRs are never touched.
       - if: steps.cpr.outputs.pull-request-number != ''
         run: |
           read -r author head < <(gh pr view "$PR" --json author,headRefName --jq '"\(.author.login) \(.headRefName)"')
-          if [[ "$author" != "${{ github.repository_owner }}" || "$head" != bot/discover-* ]]; then
+          if [[ "$author" != "${{ github.repository_owner }}" || "$head" != bot/discover ]]; then
             echo "refusing to auto-merge PR #$PR (author=$author head=$head)"; exit 0
           fi
           gh pr merge --squash --auto --delete-branch "$PR"

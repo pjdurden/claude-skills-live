@@ -14,6 +14,7 @@ const HUMAN_REASONS: ReadonlySet<FlagReason> = new Set<FlagReason>([
   "blocked",
   "dispute",
   "offtopic",
+  "duplicate",
 ])
 
 // Returns Infinity when `a` cannot be parsed. The DATE regex in schema.ts is

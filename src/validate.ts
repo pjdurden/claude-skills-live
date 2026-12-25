@@ -42,7 +42,7 @@ function isGraced(entry: Entry, now: Date): boolean {
 // the right place to shout about it.
 function isHumanHeld(entry: Entry): boolean {
   const r = entry.flag?.reason
-  return r === "dispute" || r === "blocked" || r === "offtopic"
+  return r === "dispute" || r === "blocked" || r === "offtopic" || r === "duplicate"
 }
 
 // The README badge claims "0 dead entries". Nothing computed that number — it

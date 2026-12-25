@@ -1,6 +1,7 @@
 import { daysBetween, STALE_DAYS } from "./reap"
 import type { GitHubClient, RepoMeta } from "./github"
 import type { Entry } from "./schema"
+import { inferKind, screen, type Evidence } from "./screen"
 
 export const MIN_STARS = 25
 
@@ -13,10 +14,9 @@ export const MIN_STARS = 25
 // test in discover.test.ts).
 //
 // Every query must stay anchored to a topic, a name, or a description.
-// Nothing downstream re-checks relevance — isEligible() only screens health
-// and leak-mirrors, and toEntry() stamps kind: "skill" unconditionally — so
-// the query IS the relevance gate, and an unanchored one has nothing to
-// catch it. `SKILL.md in:readme` was exactly that: full text over every
+// screen() re-checks relevance against the repo's own files, but it costs an
+// API call per candidate, so the query is still what keeps the candidate list
+// small enough to inspect. `SKILL.md in:readme` was exactly that: full text over every
 // README on GitHub, 1,364,363 results, which sorted by stars is public-apis,
 // awesome-selfhosted, awesome-go, storybook. At the 1000-result cap below it
 // alone proposed ~3,600 unrelated repos in one candidate PR.
@@ -121,8 +121,13 @@ export const BLOCKED_DESCRIPTION_PATTERNS = [
   ),
 ] as const
 
-export function isEligible(meta: RepoMeta, known: Set<string>, now: Date = new Date()): boolean {
-  if (known.has(meta.id)) return false
+// `known` holds lowercased ids: GitHub treats Foo/Bar and foo/bar as one repo.
+//
+// `now` has no default. It used to be the real clock, so tests that left it out
+// silently aged their fixtures, and on 2026-10-30 they crossed STALE_DAYS and
+// failed `validate` on every PR and on main from then on.
+export function isEligible(meta: RepoMeta, known: Set<string>, now: Date): boolean {
+  if (known.has(meta.id.toLowerCase())) return false
   if (meta.archived) return false
   if (meta.fork) return false
   if (meta.stars < MIN_STARS) return false
@@ -137,10 +142,26 @@ export function isEligible(meta: RepoMeta, known: Set<string>, now: Date = new D
   return true
 }
 
+// Upstream descriptions are written by strangers. The renderers escape markup;
+// this drops what escaping cannot show a reviewer, such as control characters,
+// zero-width text and bidi overrides, and never cuts a surrogate pair in half.
+export function cleanSummary(description: string | null): string {
+  const text = (description ?? "")
+    .replace(/\s+/g, " ")
+    .replace(/[\p{Cc}\p{Cf}\p{Co}]/gu, "")
+    .trim()
+  if (text === "") return "No description provided upstream."
+  let out = ""
+  for (const ch of text) {
+    if (out.length + ch.length > 120) break
+    out += ch
+  }
+  return out.trim()
+}
+
 export function toEntry(meta: RepoMeta, today: string): Entry {
   const name = meta.id.split("/")[1] ?? meta.id
-  const raw = (meta.description ?? "").trim()
-  const summary = raw === "" ? "No description provided upstream." : raw.slice(0, 120)
+  const summary = cleanSummary(meta.description)
   return {
     id: meta.id,
     kind: "skill",
@@ -170,14 +191,47 @@ export async function discover(
   perQuery = 1000,
 ): Promise<Entry[]> {
   const now = new Date(`${today}T00:00:00Z`)
-  const seen = new Set(known)
-  const out: Entry[] = []
+  const seen = new Set([...known].map((id) => id.toLowerCase()))
+  const candidates: string[] = []
   for (const query of SEARCH_QUERIES) {
     for (const meta of await gh.searchRepos(query, perQuery)) {
       if (!isEligible(meta, seen, now)) continue
-      seen.add(meta.id)
-      out.push(toEntry(meta, today))
+      seen.add(meta.id.toLowerCase())
+      candidates.push(meta.id)
     }
+  }
+  return admit(await gh.inspectRepos(candidates), known, today)
+}
+
+// Turns inspected repos into entries, dropping any that miss the bar. The
+// health checks run again because the inspection is newer than the search
+// result and reports the canonical name, which may already be listed.
+export function admit(
+  inspected: Map<string, Evidence | null>,
+  known: Set<string>,
+  today: string,
+  onReject: (id: string, problems: string[]) => void = (id, problems) =>
+    console.log(`skipped ${id}: ${problems.join("; ")}`),
+): Entry[] {
+  const now = new Date(`${today}T00:00:00Z`)
+  const seen = new Set([...known].map((id) => id.toLowerCase()))
+  const out: Entry[] = []
+  for (const [id, evidence] of inspected) {
+    if (evidence === null) {
+      onReject(id, ["gone"])
+      continue
+    }
+    if (!isEligible(evidence, seen, now)) {
+      onReject(id, ["fails the eligibility checks or is already listed"])
+      continue
+    }
+    const problems = screen(evidence)
+    if (problems.length > 0) {
+      onReject(id, problems)
+      continue
+    }
+    seen.add(evidence.id.toLowerCase())
+    out.push({ ...toEntry(evidence, today), kind: inferKind(evidence) })
   }
   return out
 }

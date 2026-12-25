@@ -10,6 +10,7 @@ Inclusion bar:
 
 - Relevant to Claude Code or the Agent Skills standard
 - Ships a `SKILL.md`, a `.claude-plugin/plugin.json`, or is a documented tool for the harness
+- Has a licence GitHub can detect
 - At least 25 stars, or make the case in the PR
 - Not an undiverged fork
 - Not a mirror of leaked or proprietary source
@@ -45,7 +46,10 @@ proprietary source; CI fails any PR that puts a graveyarded id back into
   setup step (a PAT secret so the bot's own PR can trigger `validate`; see
   the repo's post-push setup notes) — until that secret exists, refresh PRs
   open but do not merge themselves.
-- `discover` runs daily at 06:00 UTC and opens an additions PR for human review.
+- `discover` runs daily at 06:00 UTC and updates a single rolling additions PR
+  from the `bot/discover` branch, rebuilt from main each time. It auto-merges
+  once checks pass. Each candidate's files, licence and README are checked
+  before it is proposed; the run log lists every repo skipped and why.
 - `validate` runs on every PR (schema, README/JSON reproducibility, and the
   no-dead-entries gate — but not the age gate, since a discover PR is meant
   to sit open for multi-day review and must not be failed by its own age)

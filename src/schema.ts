@@ -3,8 +3,9 @@ import { z } from "zod"
 export const KindSchema = z.enum(["framework", "skill", "plugin", "mcp", "tool"])
 // `blocked` is a content-policy exclusion (leaked or proprietary source).
 // `offtopic` is a scope exclusion: real, legitimate software that simply is not
-// Claude Code / Agent Skills tooling. Both are permanent human decisions, but
-// conflating them would make the graveyard unreadable.
+// Claude Code / Agent Skills tooling. `duplicate` is one publisher's
+// near-identical copy of a repo that is already listed. All three are permanent
+// human decisions, but conflating them would make the graveyard unreadable.
 export const FlagReasonSchema = z.enum([
   "stale",
   "archived",
@@ -12,6 +13,7 @@ export const FlagReasonSchema = z.enum([
   "dispute",
   "blocked",
   "offtopic",
+  "duplicate",
 ])
 export const StatusSchema = z.enum(["active", "flagged", "removed"])
 export const SourceSchema = z.enum(["discovery", "pr", "manual"])

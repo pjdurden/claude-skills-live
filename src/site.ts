@@ -608,7 +608,9 @@ ${flaggedSection}
 <p><code>blocked</code> entries leak or reproduce a proprietary source (a leaked system prompt,
 for example) and are excluded on content grounds. <code>offtopic</code> entries are real,
 legitimate software that simply is not Claude Code or Agent Skills tooling; being wrong for this
-list is not a judgement on the project itself. Neither kind is reconsidered automatically.</p>
+list is not a judgement on the project itself. <code>duplicate</code> entries are near-identical
+to another repo from the same publisher that is already listed. No kind is reconsidered
+automatically.</p>
 ${graveyardSection}
 </section>
 <footer>

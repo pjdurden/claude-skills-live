@@ -2,6 +2,9 @@ import { test, expect } from "bun:test"
 import { FakeGitHubClient, type RepoMeta } from "../src/github"
 import { discover, isEligible, SEARCH_QUERIES, toEntry } from "../src/discover"
 
+// Fixed, never the real clock: the fixtures below carry fixed push dates.
+const NOW = new Date("2026-08-06T00:00:00Z")
+
 function meta(id: string, over: Partial<RepoMeta> = {}): RepoMeta {
   return {
     id,
@@ -15,16 +18,16 @@ function meta(id: string, over: Partial<RepoMeta> = {}): RepoMeta {
 }
 
 test("rejects repos under the star bar", () => {
-  expect(isEligible(meta("a/b", { stars: 24 }), new Set())).toBe(false)
-  expect(isEligible(meta("a/b", { stars: 25 }), new Set())).toBe(true)
+  expect(isEligible(meta("a/b", { stars: 24 }), new Set(), NOW)).toBe(false)
+  expect(isEligible(meta("a/b", { stars: 25 }), new Set(), NOW)).toBe(true)
 })
 
 test("rejects archived repos", () => {
-  expect(isEligible(meta("a/b", { archived: true }), new Set())).toBe(false)
+  expect(isEligible(meta("a/b", { archived: true }), new Set(), NOW)).toBe(false)
 })
 
 test("rejects a fork even when it clears stars and is not archived", () => {
-  expect(isEligible(meta("a/b", { fork: true, stars: 10_000, archived: false }), new Set())).toBe(false)
+  expect(isEligible(meta("a/b", { fork: true, stars: 10_000, archived: false }), new Set(), NOW)).toBe(false)
 })
 
 test("rejects a candidate whose pushed_at is 90+ days stale, accepts 89 days", () => {
@@ -36,34 +39,34 @@ test("rejects a candidate whose pushed_at is 90+ days stale, accepts 89 days", (
 })
 
 test("rejects ids already known", () => {
-  expect(isEligible(meta("a/b"), new Set(["a/b"]))).toBe(false)
+  expect(isEligible(meta("a/b"), new Set(["a/b"]), NOW)).toBe(false)
 })
 
 test("rejects mirrors of leaked proprietary source", () => {
-  expect(isEligible(meta("someone/claude-code-source-code"), new Set())).toBe(false)
-  expect(isEligible(meta("someone/system-prompts-leaks"), new Set())).toBe(false)
+  expect(isEligible(meta("someone/claude-code-source-code"), new Set(), NOW)).toBe(false)
+  expect(isEligible(meta("someone/system-prompts-leaks"), new Set(), NOW)).toBe(false)
 })
 
 test("rejects an id with underscore separators", () => {
-  expect(isEligible(meta("someone/system_prompts_leaks"), new Set())).toBe(false)
+  expect(isEligible(meta("someone/system_prompts_leaks"), new Set(), NOW)).toBe(false)
 })
 
 test("rejects a keyword-only mirror id with no leak token", () => {
-  expect(isEligible(meta("someone/claude-code-system-prompts"), new Set())).toBe(false)
+  expect(isEligible(meta("someone/claude-code-system-prompts"), new Set(), NOW)).toBe(false)
 })
 
 test("rejects an innocuous id whose description identifies leaked/extracted content", () => {
   const m = meta("someone/prompt-vault", {
     description: "A mirror of Claude's leaked internal system prompt, extracted verbatim.",
   })
-  expect(isEligible(m, new Set())).toBe(false)
+  expect(isEligible(m, new Set(), NOW)).toBe(false)
 })
 
 test("accepts a legitimate prompt-engineering tool that is not a mirror", () => {
   const m = meta("someone/prompt-forge", {
     description: "Write, test, and version system prompts for any LLM agent, with built-in evals.",
   })
-  expect(isEligible(m, new Set())).toBe(true)
+  expect(isEligible(m, new Set(), NOW)).toBe(true)
 })
 
 // Descriptions that merely discuss, defend against, teach about, or compare
@@ -77,21 +80,21 @@ test("accepts prompt-injection-defense tooling that discusses leaking, not leake
     description:
       "A red-teaming toolkit to test whether your system prompt leaks to users under adversarial input",
   })
-  expect(isEligible(m, new Set())).toBe(true)
+  expect(isEligible(m, new Set(), NOW)).toBe(true)
 })
 
 test("accepts a prompt-injection guard that prevents leakage rather than causing it", () => {
   const m = meta("someone/injection-guard", {
     description: "Prompt injection guard: prevents system prompt leakage to end users",
   })
-  expect(isEligible(m, new Set())).toBe(true)
+  expect(isEligible(m, new Set(), NOW)).toBe(true)
 })
 
 test("accepts a Gandalf-style CTF game about making an LLM leak its prompt", () => {
   const m = meta("someone/prompt-ctf", {
     description: "Gandalf-style CTF game where you try to make the LLM leak its system prompt",
   })
-  expect(isEligible(m, new Set())).toBe(true)
+  expect(isEligible(m, new Set(), NOW)).toBe(true)
 })
 
 test("accepts a curated list of example Claude system prompts for prompt engineering practice", () => {
@@ -99,28 +102,28 @@ test("accepts a curated list of example Claude system prompts for prompt enginee
     description:
       "A curated list of example system prompts for Claude, written by the community for prompt engineering practice",
   })
-  expect(isEligible(m, new Set())).toBe(true)
+  expect(isEligible(m, new Set(), NOW)).toBe(true)
 })
 
 test("accepts best-practice templates for writing a Claude system prompt", () => {
   const m = meta("someone/prompt-templates", {
     description: "Best practices and templates for writing a system prompt for Claude",
   })
-  expect(isEligible(m, new Set())).toBe(true)
+  expect(isEligible(m, new Set(), NOW)).toBe(true)
 })
 
 test("accepts a comparison of system prompt strategies across vendors including Claude", () => {
   const m = meta("someone/prompt-compare", {
     description: "Compare system prompt strategies across Claude, GPT-4, and Gemini",
   })
-  expect(isEligible(m, new Set())).toBe(true)
+  expect(isEligible(m, new Set(), NOW)).toBe(true)
 })
 
 test("accepts a blog post analysing how Claude's system prompt changed over time", () => {
   const m = meta("someone/prompt-blog", {
     description: "A blog post analysing why Claude's system prompt changed between versions",
   })
-  expect(isEligible(m, new Set())).toBe(true)
+  expect(isEligible(m, new Set(), NOW)).toBe(true)
 })
 
 test("toEntry truncates a long description to 120 characters", () => {

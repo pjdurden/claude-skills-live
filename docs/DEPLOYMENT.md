@@ -92,14 +92,11 @@ the prose quality true over time.
 
 ## Known gaps carried into M3
 
-- **The discovery inclusion bar is too loose.** Curation removed 15 entries
-  worth 231k stars between them — a Kubernetes platform, a Python shell, an SVG
-  icon library, two generic chat clients. All reached the index through a stray
-  `claude-code`-family topic tag on an unrelated repo. `isEligible` checks
-  known/archived/stars/blocklists and nothing else: it never checks `pushed_at`,
-  and `RepoMeta` carries no `fork` field at all, so the bar's stated "not an
-  undiverged fork" rule is unimplemented. Until that is tightened, every
-  discover PR needs a real human read rather than a skim.
+- **The relevance check is a heuristic.** Curation removed 15 entries worth
+  231k stars between them, all of which got in through a stray topic tag.
+  `screen` now requires a SKILL.md, a plugin manifest, or a README that
+  documents the harness, but it counts words, so a repo that talks about Claude
+  Code without being tooling for it can still pass.
 - **Nothing is ever removed.** The reaper flags and delists; actual removal is
   M3's vote flow. `README.md` says "flagged and delisted" accordingly.
 - **`graveyard.yaml` holds only content-policy blocks**, not reaped repos, so the

@@ -1,6 +1,7 @@
 import { test, expect } from "bun:test"
 import {
   FakeGitHubClient,
+  RealGitHubClient,
   buildBatchQuery,
   chunk,
   graphqlFailure,
@@ -111,4 +112,39 @@ test("graphqlFailure names an untyped error rather than dropping it", () => {
   const msg = graphqlFailure({ data: null, errors: [{ message: "something broke" }] })
   expect(msg).toContain("UNKNOWN")
   expect(msg).toContain("something broke")
+})
+
+async function withFetch<T>(reply: (query: string) => Response, run: () => Promise<T>): Promise<T> {
+  const real = globalThis.fetch
+  globalThis.fetch = (async (_url: string, init: RequestInit) =>
+    reply(JSON.parse(String(init.body)).query)) as unknown as typeof fetch
+  try {
+    return await run()
+  } finally {
+    globalThis.fetch = real
+  }
+}
+
+test("inspectRepos halves a batch that times out and leaves out the repo at fault", async () => {
+  const reply = (query: string) => {
+    if (query.includes('name: "huge"')) return new Response("Bad Gateway", { status: 502 })
+    const count = query.match(/repository\(/g)?.length ?? 0
+    const data = Object.fromEntries(Array.from({ length: count }, (_, i) => [`r${i}`, null]))
+    return Response.json({ data })
+  }
+  const got = await withFetch(reply, () =>
+    new RealGitHubClient("t").inspectRepos(["a/one", "a/two", "a/huge", "a/four"]),
+  )
+  expect([...got.keys()].sort()).toEqual(["a/four", "a/one", "a/two"])
+})
+
+test("getRepos waits out a secondary rate limit instead of failing the run", async () => {
+  let calls = 0
+  const reply = () =>
+    ++calls === 1
+      ? new Response("slow down", { status: 403, headers: { "retry-after": "0.01" } })
+      : Response.json({ data: { r0: null } })
+  const got = await withFetch(reply, () => new RealGitHubClient("t").getRepos(["a/b"]))
+  expect(calls).toBe(2)
+  expect(got.get("a/b")).toBeNull()
 })
