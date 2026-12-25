@@ -262,3 +262,17 @@ test("the filters UI is hidden by default so a no-JS visitor never sees dead con
   const html = renderSite(data, EMPTY_GRAVEYARD, NOW)
   expect(html).toContain('<div class="filters" id="filters" hidden>')
 })
+
+test("blocked repos are named but not linked, other excluded repos keep their link", () => {
+  const graveyard: GraveyardFile = {
+    version: 1,
+    entries: [
+      { id: "x/lure", name: "lure", url: "https://github.com/x/lure", reason: "blocked", removed: "2026-08-06" },
+      { id: "x/other", name: "other", url: "https://github.com/x/other", reason: "offtopic", removed: "2026-08-06" },
+    ],
+  }
+  const html = renderSite({ version: 1, entries: [entry("a/a")] }, graveyard, NOW)
+  expect(html).toContain("<td>x/lure</td>")
+  expect(html).not.toContain('href="https://github.com/x/lure"')
+  expect(html).toContain('href="https://github.com/x/other"')
+})

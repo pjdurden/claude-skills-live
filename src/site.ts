@@ -54,7 +54,9 @@ function graveyardRow(e: GraveyardEntry): string {
   const url = escapeHtml(e.url)
   const reason = escapeHtml(e.reason)
   const removed = escapeHtml(e.removed)
-  return `<tr><td><a href="${url}">${id}</a></td><td>${reason}</td><td>${removed}</td></tr>`
+  // A blocked repo may be unsafe to visit, so name it without linking to it.
+  const repo = e.reason === "blocked" ? id : `<a href="${url}">${id}</a>`
+  return `<tr><td>${repo}</td><td>${reason}</td><td>${removed}</td></tr>`
 }
 
 function stat(value: string, label: string): string {
@@ -606,7 +608,7 @@ ${flaggedSection}
 <section class="graveyard-section">
 <h2>Permanently excluded</h2>
 <p><code>blocked</code> entries leak or reproduce a proprietary source (a leaked system prompt,
-for example) and are excluded on content grounds. <code>offtopic</code> entries are real,
+for example) or look unsafe to install, and are listed without a link. <code>offtopic</code> entries are real,
 legitimate software that simply is not Claude Code or Agent Skills tooling; being wrong for this
 list is not a judgement on the project itself. <code>duplicate</code> entries are near-identical
 to another repo from the same publisher that is already listed. No kind is reconsidered
