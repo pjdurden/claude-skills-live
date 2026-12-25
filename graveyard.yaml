@@ -165,6 +165,11 @@ entries:
     url: https://github.com/codeaashu/claude-code
     reason: blocked
     removed: 2026-08-07
+  - id: demir02dz/claude-code-cli
+    name: claude-code-cli
+    url: https://github.com/demir02dz/claude-code-cli
+    reason: blocked
+    removed: 2026-12-25
   - id: dstackai/dstack
     name: dstack
     url: https://github.com/dstackai/dstack
@@ -260,6 +265,11 @@ entries:
     url: https://github.com/tinyplex/tinybase
     reason: offtopic
     removed: 2026-08-07
+  - id: vikramkathole23/exasol-agent-skills
+    name: exasol-agent-skills
+    url: https://github.com/vikramkathole23/exasol-agent-skills
+    reason: blocked
+    removed: 2026-12-25
   - id: xixu-me/xget
     name: xget
     url: https://github.com/xixu-me/xget

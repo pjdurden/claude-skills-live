@@ -34,6 +34,14 @@ test("a licensed repo with a skill and a README clears the bar", () => {
   expect(screen(evidence())).toEqual([])
 })
 
+test("a repo that is only a landing page is reported", () => {
+  const files = [".github", ".gitignore", "LICENSE", "README.md", "files", "index.html"]
+  expect(screen(evidence({ files, hasSkill: false, readme: "Claude Code CLI. ".repeat(40) }))).toEqual([
+    "only a landing page, no tool",
+  ])
+  expect(screen(evidence({ files: [...files, "src"] }))).toEqual([])
+})
+
 test("no licence, no README and no content are each reported", () => {
   expect(screen(evidence({ license: null }))).toEqual(["no licence"])
   expect(screen(evidence({ readme: "# hi" }))).toEqual(["no real README"])

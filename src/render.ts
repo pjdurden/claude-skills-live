@@ -54,12 +54,14 @@ export function flaggedOf(data: SkillsFile): FlaggedEntry[] {
     )
 }
 
+// The oldest check, not the newest: the badge speaks for every active entry, and
+// a batch of new entries must not make old, unchecked ones look fresh.
 export function badgeTime(active: Entry[], now: Date): string {
-  const latest = active.reduce<string | null>(
-    (acc, e) => (acc === null || e.metrics.last_checked > acc ? e.metrics.last_checked : acc),
+  const oldest = active.reduce<string | null>(
+    (acc, e) => (acc === null || e.metrics.last_checked < acc ? e.metrics.last_checked : acc),
     null,
   )
-  const stamp = latest ?? now.toISOString().replace(/\.\d+Z$/, "Z")
+  const stamp = oldest ?? now.toISOString().replace(/\.\d+Z$/, "Z")
   return `${stamp.slice(0, 10)} ${stamp.slice(11, 16)} UTC`
 }
 

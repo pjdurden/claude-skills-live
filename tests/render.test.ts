@@ -68,12 +68,12 @@ test("json export contains only active entries and is stable", () => {
   expect(json.entries.map((e: Entry) => e.id)).toEqual(["a/a"])
 })
 
-test("uses the most recent last_checked across active entries for the badge", () => {
+test("the badge shows the oldest last_checked, so new entries cannot make old ones look fresh", () => {
   const older = entry("a/a", 1)
   const newer = entry("b/b", 2, {
     metrics: { stars: 2, pushed_at: "2026-08-01", archived: false, last_checked: "2026-08-06T09:30:00Z" },
   })
-  expect(renderReadme({ version: 1, entries: [older, newer] }, NOW)).toContain("2026-08-06 09:30 UTC")
+  expect(renderReadme({ version: 1, entries: [older, newer] }, NOW)).toContain("2026-08-06 04:00 UTC")
 })
 
 test("summary containing pipe character is escaped", () => {

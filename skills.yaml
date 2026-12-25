@@ -42962,20 +42962,6 @@ entries:
       pushed_at: 2026-10-28
       archived: false
       last_checked: 2026-10-28T10:24:33Z
-  - id: demir02dz/claude-code-cli
-    kind: tool
-    name: claude-code-cli
-    url: https://github.com/demir02dz/claude-code-cli
-    summary: "Claude Code CLI: command-line client with a no-cost tier, scoped feature set"
-    tags: []
-    added: 2026-12-25
-    source: discovery
-    status: active
-    metrics:
-      stars: 168
-      pushed_at: 2026-12-25
-      archived: false
-      last_checked: 2026-12-25T00:00:00Z
   - id: dennisdoomen/CSharpGuidelines
     kind: skill
     name: CSharpGuidelines
@@ -89413,20 +89399,6 @@ entries:
       since: 2026-08-27
       issue: null
       grace_until: null
-  - id: vikramkathole23/exasol-agent-skills
-    kind: tool
-    name: exasol-agent-skills
-    url: https://github.com/vikramkathole23/exasol-agent-skills
-    summary: "Exasol Agent Skills: AI Agent Utilities for Database Operations"
-    tags: []
-    added: 2026-12-25
-    source: discovery
-    status: active
-    metrics:
-      stars: 161
-      pushed_at: 2026-12-25
-      archived: false
-      last_checked: 2026-12-25T00:00:00Z
   - id: vincentsch/explainroo
     kind: skill
     name: explainroo

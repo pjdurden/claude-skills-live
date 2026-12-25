@@ -4,7 +4,7 @@
 
 An automatically verified index of Claude Code and Agent Skills tooling.
 
-> ✅ **0 dead entries · 5562 verified · last checked 2026-12-25 00:00 UTC**
+> ✅ **0 dead entries · 5560 verified · last checked 2026-10-28 00:00 UTC**
 
 Every entry is re-checked daily. Anything archived, deleted, or untouched for 90 days is
 flagged and delisted from the tables below, with the reason and the date it happened
@@ -5475,11 +5475,9 @@ separate: it holds entries permanently excluded from the index and never reconsi
 | [Mt-Youya/dsh-plugins](https://github.com/Mt-Youya/dsh-plugins) | 175 | 2026-12-09 |  | DSH Web GUI 的「会话洞察」面板：解析 Claude Code / DSH / Codex 以及 Cursor / Pi / Antigravity / VS Code 系 / Cline·Roo 的会话日志，把模型每一轮实际收到 |
 | [splashxmoon/friday-code](https://github.com/splashxmoon/friday-code) | 174 | 2026-12-23 |  | Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster. |
 | [huh7i5/AI-prompts-writing](https://github.com/huh7i5/AI-prompts-writing) | 171 | 2026-12-23 |  | 自动识别论文写作进度，帮你从选题写到返修稿。AI 可分析数据、绘图、核对引用，按审稿意见修改论文。Automated academic writing · Prompts & Agent Skills for Codex and Claud |
-| [demir02dz/claude-code-cli](https://github.com/demir02dz/claude-code-cli) | 168 | 2026-12-25 |  | Claude Code CLI: command-line client with a no-cost tier, scoped feature set |
 | [atharva557/teach-me-everything](https://github.com/atharva557/teach-me-everything) | 165 | 2026-12-24 |  | A Claude skill that turns any topic or study material into an interactive, textbook-style study book: one HTML file for |
 | [mawero83/google-sre-skills](https://github.com/mawero83/google-sre-skills) | 164 | 2026-12-03 |  | Agent skills for Google SRE (SLOs, incidents, AI ops). |
 | [galiprandi/job-seeker](https://github.com/galiprandi/job-seeker) | 161 | 2026-12-14 |  | Automate your job search with your favorite coding agent. Skills, guides, and scripts that any agent (Devin, Claude, Cur |
-| [vikramkathole23/exasol-agent-skills](https://github.com/vikramkathole23/exasol-agent-skills) | 161 | 2026-12-25 |  | Exasol Agent Skills: AI Agent Utilities for Database Operations |
 | [ferhatcore/claude-codex-project-os](https://github.com/ferhatcore/claude-codex-project-os) | 154 | 2026-11-13 |  | Project management for Claude Code and Codex with shared task files, developer and QA roles, and human approvals. |
 | [notivn/AIEVv2](https://github.com/notivn/AIEVv2) | 154 | 2026-12-16 |  | Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). K |
 | [OrrrGE/cos-topconf-skill](https://github.com/OrrrGE/cos-topconf-skill) | 147 | 2026-12-04 |  | A meta-skill that distills any research domain's top-venue papers or study materials into an anti-defensive, mechanicall |

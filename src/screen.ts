@@ -47,6 +47,15 @@ function mentionsHarness(e: Evidence): boolean {
 
 const PAPERWORK = /^(readme|license|licence|copying|contributing|code_of_conduct|security|changelog|notice)\b|^\.(git|github|gitignore|gitattributes|editorconfig)$/i
 
+// A README, a web page and pictures, with nothing to install or read. Fake
+// installers are built this way: the button leads to a page that hands the
+// visitor a script, which the repo itself never contains.
+const LANDING = /^(index\.html|files|assets|images?|docs|\.nojekyll|cname)$/i
+
+function isLandingPageOnly(files: string[]): boolean {
+  return files.some((f) => /^index\.html$/i.test(f)) && files.every((f) => PAPERWORK.test(f) || LANDING.test(f))
+}
+
 // Returns every reason a repo misses the bar, empty when it clears it.
 // Stars, age, archive and fork status are isEligible's job.
 export function screen(e: Evidence): string[] {
@@ -54,6 +63,7 @@ export function screen(e: Evidence): string[] {
   if (e.license === null) problems.push("no licence")
   if (e.readme.trim().length < MIN_README_CHARS) problems.push("no real README")
   if (!e.files.some((f) => !PAPERWORK.test(f))) problems.push("no content beyond paperwork files")
+  if (isLandingPageOnly(e.files)) problems.push("only a landing page, no tool")
   if (!e.hasSkill && !e.hasPlugin && !documentsHarness(e)) {
     problems.push("no SKILL.md, no plugin manifest, not documented for the harness")
   } else if (!mentionsHarness(e)) {
